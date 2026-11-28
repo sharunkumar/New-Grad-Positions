@@ -1,222 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Legal & General",
-        "id": "2cd4ebd8-d255-4ca4-ad6e-150ec4fe6788",
-        "title": "Graduate Software Engineer - Java",
-        "active": false,
-        "date_updated": 1775121804,
-        "date_posted": 1775120460,
-        "url": "https://jobs.smartrecruiters.com/LegalAndGeneral/744000118352517",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Legal-And-General",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Uline",
-        "id": "d2442b70-ee06-4abe-90e4-9b14a0f6d84d",
-        "title": "Associate Ecommerce Data Analyst",
-        "active": false,
-        "date_updated": 1775121481,
-        "date_posted": 1775120729,
-        "url": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Associate-eCommerce-Data-Analyst_R262768-1",
-        "locations": [
-            "Waukegan, IL",
-            "Milwaukee, WI",
-            "Pleasant Prairie, WI",
-            "Morton Grove, IL",
-            "Kenosha, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/Uline",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "VELCO",
-        "id": "9e38a26e-d134-40a8-b532-4b4ed6354205",
-        "title": "OT Data Engineer",
-        "active": false,
-        "date_updated": 1775140381,
-        "date_posted": 1775139030,
-        "url": "https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/OT-Data-Engineer_JR26-42-1",
-        "locations": [
-            "Putnam, NY"
-        ],
-        "company_url": "https://simplify.jobs/c/VELCO",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "cfeec6c2-1dbf-481b-98b2-af5683d79f9e",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775140381,
-        "date_posted": 1775138868,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056003",
-        "locations": [
-            "Cornwall, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Egis Group",
-        "id": "5314d3f2-7317-484b-bfd1-ebdd180b667a",
-        "title": "Graduate Data Analyst",
-        "active": false,
-        "date_updated": 1775140381,
-        "date_posted": 1775138629,
-        "url": "https://jobs.smartrecruiters.com/EgisGroup/744000118413558",
-        "locations": [
-            "Watford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Egis-Group",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Bernhard",
-        "id": "1bb21e35-11cd-470e-a4d0-9f0a749bc00c",
-        "title": "Energy Analyst 1",
-        "active": false,
-        "date_updated": 1775140762,
-        "date_posted": 1775138727,
-        "url": "https://careers-enfra.icims.com/jobs/9651/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Little Rock, AR"
-        ],
-        "company_url": "https://simplify.jobs/c/Bernhard",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "c9059eef-e008-4f63-9c6f-44a1826c70ec",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775140381,
-        "date_posted": 1775138866,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400055984",
-        "locations": [
-            "Bangor, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "c76b7892-133b-4e6c-9062-a6635deea804",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775140381,
-        "date_posted": 1775138867,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056002",
-        "locations": [
-            "Cornwall, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "be117c0d-605f-4386-8ef9-55ab169691d2",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775140381,
-        "date_posted": 1775138867,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056004",
-        "locations": [
-            "Cornwall, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Intel",
-        "id": "2e2e284e-a016-4be4-9dd1-40ea71fd871f",
-        "title": "Post-silicon Validation and Debug Engineer",
-        "active": false,
-        "date_updated": 1775140816,
-        "date_posted": 1775138926,
-        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Post-silicon-Validation-and-Debug-Engineer_JR0282307",
-        "locations": [
-            "Hillsboro, OR",
-            "Folsom, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Intel",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Fragomen",
-        "id": "d9727f36-a84c-4a6a-894e-05d742abb214",
-        "title": "Support Engineer",
-        "active": false,
-        "date_updated": 1775140381,
-        "date_posted": 1775138758,
-        "url": "https://fragomen.wd1.myworkdayjobs.com/FragomenCareers/job/GB-London-Offsite/Support-Engineer_REQ-025148",
-        "locations": [
-            "London, UK",
-            "Sheffield, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Fragomen",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "American Electric Power",
         "id": "bbd7f28f-8a6a-441e-a3e3-94af4195d9c2",
@@ -3013,31 +2797,6 @@
             "Sunnyvale, CA"
         ],
         "company_url": "https://simplify.jobs/c/Uber",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Google",
-        "id": "575cf92d-dfb0-4aff-ac98-9253c62d7837",
-        "title": "Product Manager 1 - YouTube Ads Responsibility",
-        "active": false,
-        "date_updated": 1775291558,
-        "date_posted": 1775120776,
-        "url": "https://www.google.com/about/careers/applications/jobs/results/92907964775441094",
-        "locations": [
-            "Seattle, WA",
-            "San Bruno, CA",
-            "Kirkland, WA",
-            "NYC",
-            "Mountain View, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Google",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -77839,7 +77598,7 @@
         "company_name": "Pennsylvania State University",
         "id": "f3ff741f-77be-4b2a-b009-89ebdaa0cbec",
         "title": "Embedded Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1779963040,
         "date_posted": 1778946351,
         "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Embedded-Software-Engineer_REQ_0000078042-1",
@@ -141112,7 +140871,7 @@
         "company_name": "Hudson River Trading",
         "id": "053e56c0-3d9e-4d1c-83c7-b891671a652c",
         "title": "Algorithm Developer New Grad - Quant Researcher",
-        "active": true,
+        "active": false,
         "date_updated": 1783982607,
         "date_posted": 1783981845,
         "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052050",
@@ -141177,7 +140936,7 @@
         "company_name": "Hudson River Trading",
         "id": "33d712fe-87e1-49e6-ba71-1dd17d118d63",
         "title": "Algorithm Developer - Quant Researcher",
-        "active": true,
+        "active": false,
         "date_updated": 1783982164,
         "date_posted": 1783981844,
         "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845",
@@ -316220,7 +315979,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "82c3e17d-b1b7-4c37-9aa1-e64089e53038",
         "title": "Software Engineer - Block Storage",
-        "active": true,
+        "active": false,
         "date_updated": 1792154703,
         "date_posted": 1792108800,
         "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bristol-Avon-United-Kingdom/Software-Engineer---Block-Storage-UK_1214489-3",
@@ -328138,7 +327897,7 @@
         "company_name": "Sony",
         "id": "8b4dde72-d76e-44fb-ae3b-880b0760daf7",
         "title": "BI Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1792770482,
         "date_posted": 1791849600,
         "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Weybridge/BI-Specialist_JR-119725-1",
@@ -350567,7 +350326,7 @@
         "company_name": "Kyndryl",
         "id": "7e76f4ab-d701-446b-b1ee-ec844bfc91eb",
         "title": "Associate Data Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1794266299,
         "date_posted": 1794266124,
         "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylEarlyCareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Data-Engineer_R-66870-1",
@@ -357858,7 +357617,7 @@
         "company_name": "Boeing",
         "id": "e269fc40-0943-4e09-bb96-e5d7ecdffddc",
         "title": "Design and Analysis Engineer Entry Level or Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1794611281,
         "date_posted": 1794528000,
         "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Oklahoma-City-OK/C-17-Design-and-Analysis-Engineer--Entry-Level-or-Associate-_JR2026525656-1",
@@ -357899,7 +357658,7 @@
         "company_name": "Booz Allen",
         "id": "86dc48c7-e0e6-4e9c-ae41-b5cfea3fc7d1",
         "title": "Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1794610991,
         "date_posted": 1794528000,
         "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/Data-Scientist_R0253537",
@@ -366663,7 +366422,7 @@
         "company_name": "Sanofi",
         "id": "87a9cd09-aa80-4a38-b349-50fc6e8c491c",
         "title": "Product Analyst New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1795401216,
         "date_posted": 1795132800,
         "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Toronto-ON/XMLNAME-2027-Digital-Graduate-Program--Product-Analyst-_R2879279-1",
@@ -372525,5 +372284,23 @@
         "degrees": [
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teledyne",
+        "id": "d3a0c876-3fe1-4013-b6bd-6208bd10aa06",
+        "title": "Electronics Development Technician",
+        "active": true,
+        "date_updated": 1795865405,
+        "date_posted": 1791763200,
+        "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/UK---Lincoln/Development-Technican_REQ36526",
+        "locations": [
+            "Lincoln, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Teledyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
