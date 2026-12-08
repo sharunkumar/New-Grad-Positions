@@ -3,170 +3,6 @@
         "source": "Simplify",
         "category": "Quant",
         "company_name": "Sainsbury's",
-        "id": "fb8eb01f-7ad4-4126-bab1-e4a751a844f4",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775974874,
-        "date_posted": 1775974030,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056928",
-        "locations": [
-            "Gloucester, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Warner Bros.",
-        "id": "269d6830-ae46-4832-9885-3113813196d0",
-        "title": "NCAA Digital Product Management Post Grad",
-        "active": false,
-        "date_updated": 1775974874,
-        "date_posted": 1775974048,
-        "url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/GA-Atlanta-1050-Techwood-Drive-NW/NCAA-Digital-Post-Grad---Product-Management_R000104539-2",
-        "locations": [
-            "Atlanta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Warner-Bros",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "General Dynamics Information Technology",
-        "id": "01787816-8966-4027-a6ce-b97e50dfa2b8",
-        "title": "UiPath Robotic Process Automation Developer Associate",
-        "active": false,
-        "date_updated": 1775975218,
-        "date_posted": 1775973903,
-        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-LA-Bossier-City/UiPath-Robotic-Process-Automation-Developer-Associate_RQ218022",
-        "locations": [
-            "Shreveport, LA"
-        ],
-        "company_url": "https://simplify.jobs/c/GDIT",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "e7c08e06-5300-43f4-9eda-5ccd0139d5b6",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775985850,
-        "date_posted": 1775984663,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056934",
-        "locations": [
-            "Edinburgh, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "d8810d79-38b1-459e-91e9-b1ae606dab19",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1775985850,
-        "date_posted": 1775984671,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056932",
-        "locations": [
-            "Edinburgh, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "fcadd292-1b3f-4fc7-9227-6b030880bc1a",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776003856,
-        "date_posted": 1776002826,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056951",
-        "locations": [
-            "Oxford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "f7519d2b-cdf3-4529-be21-5e3f975b8d0f",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776003856,
-        "date_posted": 1776002826,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056960",
-        "locations": [
-            "Crawley, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "26de23a1-d14d-4bba-b447-9745475b28cc",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776003856,
-        "date_posted": 1776002826,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056957",
-        "locations": [
-            "Brighton, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
-        "id": "1e1be3ba-50ce-4520-8107-ceeb79d788e6",
-        "title": "Trading Assistant",
-        "active": false,
-        "date_updated": 1776003856,
-        "date_posted": 1776002830,
-        "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400056952",
-        "locations": [
-            "Oxford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Sainsburys",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Sainsbury's",
         "id": "e11763b4-d003-467c-b5da-bef9cfc6edb2",
         "title": "Trading Assistant",
         "active": false,
@@ -174387,7 +174223,7 @@
         "company_name": "Omnicom Group",
         "id": "0067b53f-8c1d-4cf6-b861-6cf48ef9198a",
         "title": "Analytics Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1785798746,
         "date_posted": 1785715200,
         "url": "https://interpublic.wd5.myworkdayjobs.com/omc/job/Washington-District-of-Columbia-United-States-of-America/Analyst--Analytics_R10081",
@@ -221313,7 +221149,7 @@
         "company_name": "Tesla",
         "id": "cc1bf924-5d1c-465d-873d-d2e803f566d2",
         "title": "Data Collection Operator - Optimus - Afternoon Shift",
-        "active": false,
+        "active": true,
         "date_updated": 1787826425,
         "date_posted": 1784078607,
         "url": "https://www.tesla.com/careers/search/job/276807",
@@ -228260,7 +228096,7 @@
         "company_name": "Stripe",
         "id": "4185d322-e92e-48f6-8b8c-373eaf711a48",
         "title": "Software Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1788254249,
         "date_posted": 1788254086,
         "url": "https://stripe.com/jobs/search?gh_jid=8130930",
@@ -237437,7 +237273,7 @@
         "company_name": "Lutron Electronics",
         "id": "65fb320d-4bf5-43e6-818a-db47e95e1353",
         "title": "Electronics Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1786680001,
         "date_posted": 1786679895,
         "url": "https://careers.lutron.com/jobs/5179?icims=1",
@@ -242821,7 +242657,7 @@
         "company_name": "First National Bank",
         "id": "0c2c63b6-2c00-408f-acd2-927456d13ea4",
         "title": "Consumer Product Development Program Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1788453554,
         "date_posted": 1788393600,
         "url": "https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Pittsburgh-PA/Consumer-Product-Development-Program-Associate_2026-02159",
@@ -260554,7 +260390,7 @@
         "company_name": "Rolls-Royce",
         "id": "16d72e19-4fbb-4539-842e-ab1c221c3562",
         "title": "Junior Machine Learning Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1789416944,
         "date_posted": 1789344000,
         "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Indianapolis/Junior-Machine-Learning-Engineering_JR6160142",
@@ -264823,7 +264659,7 @@
         "company_name": "Collaborative Robotics",
         "id": "cc8d3673-4565-4ffd-a5c0-93d99f5efcab",
         "title": "Robotics Data Collection Operator",
-        "active": true,
+        "active": false,
         "date_updated": 1789608061,
         "date_posted": 1789607966,
         "url": "https://jobs.ashbyhq.com/cobot/9a96442e-d4bc-4482-9aac-8622d96fa7df/application?embed=true",
@@ -275952,7 +275788,7 @@
         "company_name": "RTX",
         "id": "26985919-55e8-4701-a4ca-b10a02c19de3",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1790721456,
         "date_posted": 1790640000,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Software-Engineer-I--Onsite_01878662",
@@ -301733,7 +301569,7 @@
         "company_name": "Brown & Brown Insurance",
         "id": "0a264790-fc03-4d54-97bd-6403679d2ff3",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792189804,
         "date_posted": 1792108800,
         "url": "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Olivette-MO-USA/Software-Engineer_R26_0000003648",
@@ -306928,7 +306764,7 @@
         "company_name": "Xaira Therapeutics",
         "id": "3f1e39bd-ca4d-4c3c-a7eb-d986f4e70d2f",
         "title": "Robotics Systems & Simulation Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792621802,
         "date_posted": 1792621634,
         "url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5255784007",
@@ -315533,7 +315369,7 @@
         "company_name": "Microsoft",
         "id": "add2af69-d211-451e-87a2-8feb56317943",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793054576,
         "date_posted": 1793054508,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557025694",
@@ -341223,7 +341059,7 @@
         "company_name": "Pragmatike",
         "id": "2cde737f-e861-46bc-b7ac-daee0debbfa5",
         "title": "Research Engineer - Synthetic Data",
-        "active": true,
+        "active": false,
         "date_updated": 1794525302,
         "date_posted": 1794441600,
         "url": "https://jobs.ashbyhq.com/pragmatike/e51d910a-a3e6-459d-b3b5-ffa1d300c256/application?embed=true",
@@ -343218,7 +343054,7 @@
         "company_name": "Shield AI",
         "id": "c8035f9a-6e11-496d-9a68-71471e6d4515",
         "title": "Staff Technician - Hardware Test",
-        "active": false,
+        "active": true,
         "date_updated": 1794652561,
         "date_posted": 1793577600,
         "url": "https://jobs.ashbyhq.com/shield/c2edad52-02ed-4e70-9aea-a56b18a8452f/application?embed=true",
@@ -344140,7 +343976,7 @@
         "company_name": "Silna Health",
         "id": "cb7f4a74-22dc-4d4d-9e2b-545993a511a8",
         "title": "AI Deployment Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1794872881,
         "date_posted": 1794787200,
         "url": "https://jobs.ashbyhq.com/silnahealth.com/61222b3c-70fd-4e80-8903-468d96070833/application?embed=true",
@@ -344566,7 +344402,7 @@
         "company_name": "Joy Baking Group",
         "id": "f3ce5b57-c912-400a-9320-e837fda505df",
         "title": "Data Analytics Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1794900246,
         "date_posted": 1790553600,
         "url": "https://careers-joybakinggroup.icims.com/jobs/1472/job?mobile=true&needsRedirect=false",
@@ -346403,7 +346239,7 @@
         "company_name": "Bloom Ads",
         "id": "52842b72-580a-4029-af03-19bd23fbd290",
         "title": "Data Analytics Coordinator",
-        "active": true,
+        "active": false,
         "date_updated": 1794987185,
         "date_posted": 1794987049,
         "url": "https://bloomadsglobalmedia.bamboohr.com/careers/141/",
@@ -349368,7 +349204,7 @@
         "company_name": "Zscaler",
         "id": "bb4df03f-cdf9-493c-8743-3f139dc83df3",
         "title": "Software Development Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1795218665,
         "date_posted": 1795196320,
         "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
@@ -351397,7 +351233,7 @@
         "company_name": "National Centre for Social Research",
         "id": "8fdddced-ab2f-44cd-bf1d-4ea9fa6cacc6",
         "title": "Data Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1795446902,
         "date_posted": 1787738225,
         "url": "https://natcen.pinpointhq.com/en/postings/2b62fea5-7b5e-4389-bd88-dc48686b7c23?ats=pinpointhq",
@@ -352228,7 +352064,7 @@
         "company_name": "DMC Engineering",
         "id": "554f65c8-7189-448f-98c8-ddc4539f0066",
         "title": "Entry Level Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1795516021,
         "date_posted": 1794501635,
         "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008",
@@ -352623,7 +352459,7 @@
         "company_name": "Consolidated Edison",
         "id": "5c47b2c0-c332-4e95-8bfe-c85a279da736",
         "title": "Associate \u2013 Research & Development",
-        "active": true,
+        "active": false,
         "date_updated": 1795562290,
         "date_posted": 1795562159,
         "url": "https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000518",
@@ -352743,7 +352579,7 @@
         "company_name": "Dell Technologies",
         "id": "2565567e-75a7-4ed1-9ff8-0a0d63006997",
         "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-        "active": true,
+        "active": false,
         "date_updated": 1795567880,
         "date_posted": 1795567731,
         "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999",
@@ -354737,7 +354573,7 @@
         "company_name": "GSK",
         "id": "b1d2c06a-2fa2-4019-9a10-0f5175045ea4",
         "title": "AI/ML Engineer - AI for Portfolio Strategy",
-        "active": false,
+        "active": true,
         "date_updated": 1795827066,
         "date_posted": 1795046400,
         "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/London-The-Stanley-Building/AI-ML-Engineer---AI-for-Portfolio-Strategy_451935",
@@ -354885,7 +354721,7 @@
         "company_name": "DS Smith",
         "id": "2dbc8bbd-3cac-4345-8cfa-26226d12125e",
         "title": "Master Data Administrator",
-        "active": true,
+        "active": false,
         "date_updated": 1795826528,
         "date_posted": 1795564800,
         "url": "https://dssmith.wd3.myworkdayjobs.com/careers/job/Caerphilly/Master-Data-Administrator_R-15401-1",
@@ -355180,7 +355016,7 @@
         "company_name": "DS Smith",
         "id": "08f8194e-6a62-4b95-9e1b-9d06724b3b3e",
         "title": "Master Data Administrator",
-        "active": true,
+        "active": false,
         "date_updated": 1795829042,
         "date_posted": 1795564800,
         "url": "https://dssmith.wd3.myworkdayjobs.com/dss_internal/job/Caerphilly/Master-Data-Administrator_R-15401",
@@ -357377,7 +357213,7 @@
         "company_name": "Barclays",
         "id": "e36c03d4-b4e1-40b3-ac11-fcb28fbfc28c",
         "title": "Technical Product Owner",
-        "active": true,
+        "active": false,
         "date_updated": 1796051703,
         "date_posted": 1796051571,
         "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Bournemouth-The-Helm-Holdenhurst-Road/Business-Analyst_JR-0000118933",
@@ -359052,7 +358888,7 @@
         "company_name": "Informed Solutions",
         "id": "b5ae03cc-4c58-4ad9-a945-108b615bc5da",
         "title": "Graduate Associate - Technical Consultant",
-        "active": true,
+        "active": false,
         "date_updated": 1796138828,
         "date_posted": 1796138702,
         "url": "https://apply.workable.com/informed-solutions/j/EB80CA1791/apply",
@@ -359276,7 +359112,7 @@
         "company_name": "Clemson University",
         "id": "fe97e7cd-edbb-4fdc-a64c-57c2059045c2",
         "title": "Laboratory Aide",
-        "active": true,
+        "active": false,
         "date_updated": 1796139007,
         "date_posted": 1796083200,
         "url": "https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/CLEMSON-SC/Laboratory-Aide_JR-11134",
@@ -359998,7 +359834,7 @@
         "company_name": "University of Miami",
         "id": "c72986f8-81bc-41a1-b876-a1fc23102146",
         "title": "Medical Intelligence Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796168403,
         "date_posted": 1796083200,
         "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Medical-Intelligence-Analyst-I_R100103704",
@@ -361090,7 +360926,7 @@
         "company_name": "Western Digital",
         "id": "bb028e33-c0f5-4435-a960-6816afc15436",
         "title": "Senior Design & Failure Analysis Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796253662,
         "date_posted": 1796252440,
         "url": "https://jobs.smartrecruiters.com/WesternDigital/744000164911129",
@@ -362551,7 +362387,7 @@
         "company_name": "Zebra Technologies",
         "id": "8aa7dd06-264b-484b-87c0-eb991d91ad60",
         "title": "Software Developer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796312209,
         "date_posted": 1796256000,
         "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-I--Software-Engineer--Professional-I_JR104225",
@@ -362897,7 +362733,7 @@
         "company_name": "Aurora Innovation",
         "id": "9d565854-e38d-4ddd-aca0-b1bebd056765",
         "title": "Software Engineer - Customer Experience",
-        "active": true,
+        "active": false,
         "date_updated": 1796341863,
         "date_posted": 1796256000,
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e/application?embed=true",
@@ -363589,7 +363425,7 @@
         "company_name": "WPP Media",
         "id": "b69dc0d1-6239-43f8-8ebc-9c290f37cbc3",
         "title": "Data Engineer - Global Client Solutions",
-        "active": true,
+        "active": false,
         "date_updated": 1796399865,
         "date_posted": 1796395143,
         "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5498864008",
@@ -363707,7 +363543,7 @@
         "company_name": "Huntington Bancshares",
         "id": "33f77292-ee70-440f-a39e-2db6f82d2352",
         "title": "Technology Delivery Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796400241,
         "date_posted": 1796342400,
         "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077439",
@@ -365409,7 +365245,7 @@
         "company_name": "Centene",
         "id": "b27dfd4c-725e-4607-9cc2-103bc159c627",
         "title": "Context Data Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1796685539,
         "date_posted": 1796601600,
         "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Context-Data-Analyst-I---Wisdom-AI_1679085-1",
@@ -365446,7 +365282,7 @@
         "company_name": "Huntington Bancshares",
         "id": "744ddb41-e27f-4961-a054-a2894ffeffd6",
         "title": "Technology Delivery Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796685302,
         "date_posted": 1796601600,
         "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077438",
@@ -366226,6 +366062,619 @@
             "Chicago, IL"
         ],
         "company_url": "https://simplify.jobs/c/Diraq",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bloom Ads",
+        "id": "f77a1d59-a0ef-4f2c-b544-e506d7857ef7",
+        "title": "Data Analytics Coordinator",
+        "active": true,
+        "date_updated": 1796696821,
+        "date_posted": 1796696727,
+        "url": "https://bloomadsglobalmedia.bamboohr.com/careers/142/",
+        "locations": [
+            "Woodland Hills, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bloom-Ads",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Baba",
+        "id": "27eb28eb-b1d7-4950-b120-4bcd348d7f04",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1796696821,
+        "date_posted": 1796601600,
+        "url": "https://jobs.ashbyhq.com/baba/a9fb1a9c-88c6-4c39-903f-37dc19696018/application?embed=true",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Baba",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Adobe",
+        "id": "ac19db3e-3d64-4efc-a30b-c416959ae317",
+        "title": "Research Scientist/Engineer",
+        "active": true,
+        "date_updated": 1796696299,
+        "date_posted": 1796601600,
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Adobe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "DHI Group",
+        "id": "c04ecdf1-d5a2-4f0b-93ef-10b07851120b",
+        "title": "Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796697001,
+        "date_posted": 1796687065,
+        "url": "https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003",
+        "locations": [
+            "Des Moines, IA",
+            "Remote in USA",
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/DHI-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Grant PUD",
+        "id": "4c89f10a-860e-47f2-9a1f-251053e69bc4",
+        "title": "Software Developer Engineer 1",
+        "active": true,
+        "date_updated": 1796699175,
+        "date_posted": 1796699031,
+        "url": "https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338",
+        "locations": [
+            "Ephrata, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/GrantPUD",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SiTime",
+        "id": "d19ce8ea-9484-4ac4-9778-9416c945351b",
+        "title": "Analog / Mixed Signal Verification Engineer",
+        "active": true,
+        "date_updated": 1796714282,
+        "date_posted": 1796710126,
+        "url": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4538884009",
+        "locations": [
+            "Arizona"
+        ],
+        "company_url": "https://simplify.jobs/c/SiTime",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ocado Group",
+        "id": "75ce3bd7-eca2-4474-ae65-5f54e102d8cb",
+        "title": "Software Engineering Graduate",
+        "active": true,
+        "date_updated": 1796716465,
+        "date_posted": 1793699553,
+        "url": "https://job-boards.eu.greenhouse.io/ocadograduate/jobs/5025637101",
+        "locations": [
+            "London, UK",
+            "Hatfield, UK",
+            "Welwyn Garden City, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Ocado-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Ocado Group",
+        "id": "3055c7fa-7a8b-4fbf-ba20-17c179af60a1",
+        "title": "Hardware Engineering Graduate - Robotics & Automation",
+        "active": true,
+        "date_updated": 1796716465,
+        "date_posted": 1794992958,
+        "url": "https://job-boards.eu.greenhouse.io/ocadograduate/jobs/5040997101",
+        "locations": [
+            "Hatfield, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Ocado-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Dell Technologies",
+        "id": "151e40b2-9133-4372-aaaf-9abf682abc11",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796715398,
+        "date_posted": 1796715288,
+        "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772",
+        "locations": [
+            "Hopkinton, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Dell-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Relativity Space",
+        "id": "69ff8bb0-22cb-4a14-b056-894f207e582d",
+        "title": "Software Engineer 1 - Factory Platform",
+        "active": true,
+        "date_updated": 1796723668,
+        "date_posted": 1794957753,
+        "url": "https://boards.greenhouse.io/relativity/jobs/8949325002",
+        "locations": [
+            "Long Beach, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Relativity-Space",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ION Group",
+        "id": "546b6462-6dbf-4660-9844-f0e047196d87",
+        "title": "Software Developer - 2027 Leadership Development Program",
+        "active": true,
+        "date_updated": 1796724549,
+        "date_posted": 1796724472,
+        "url": "https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ION-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Sports Info Solutions",
+        "id": "e849a33b-4e7d-4418-91c8-43a45657c03a",
+        "title": "College Basketball Scout",
+        "active": true,
+        "date_updated": 1796726551,
+        "date_posted": 1794959813,
+        "url": "https://sportsinfosolutions1.applytojob.com/apply/Gsf3kwCVKy/20262027-College-Basketball-Scout-Oklahoma-StateOklahoma",
+        "locations": [
+            "Stillwater, OK"
+        ],
+        "company_url": "https://simplify.jobs/c/Sports-Info-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MBDA",
+        "id": "98a16543-08de-4d79-bbab-5858ca7a3b9f",
+        "title": "Software Engineering Degree Apprentice",
+        "active": true,
+        "date_updated": 1796728732,
+        "date_posted": 1796688000,
+        "url": "https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Bolton/Software-Engineering-Level-6-Degree-Apprenticeship-2027_R41169",
+        "locations": [
+            "Bolton, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/MBDA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Leidos",
+        "id": "b7d95049-f152-4ff5-9088-f19f28bfa4f5",
+        "title": "Java Software Engineer",
+        "active": true,
+        "date_updated": 1796734862,
+        "date_posted": 1794441600,
+        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Java-Software-Engineer_R-00196797",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Leidos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Weekday AI",
+        "id": "1c479c8e-9cf4-4390-9d05-181cacd5bc01",
+        "title": "Generalist",
+        "active": true,
+        "date_updated": 1796737141,
+        "date_posted": 1796736982,
+        "url": "https://apply.workable.com/weekday-1/j/47790038EA/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Weekday-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bally's Intralot",
+        "id": "9f3a5103-cdea-40ae-b096-c78790d33b32",
+        "title": "Graduate Insight Analyst",
+        "active": true,
+        "date_updated": 1796742370,
+        "date_posted": 1796732766,
+        "url": "https://ballysintralotsa.recruitee.com/o/graduate-insight-analyst",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Ballys-Intralot",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "fdfbcdec-7396-4905-9734-3ed212eb7ac1",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796742370,
+        "date_posted": 1796688000,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077472",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "L3Harris Technologies",
+        "id": "eb0c7b54-bd80-4bc8-b35a-23a48d1834dc",
+        "title": "Senior Associate Software Engineer",
+        "active": true,
+        "date_updated": 1796742663,
+        "date_posted": 1796742245,
+        "url": "https://jobs.l3harris.com/job/Cape-Canaveral-AF-Station-Senior-Associate,-Software-Engineer-FL-32920/1456717700/?ats=successfactors",
+        "locations": [
+            "Cape Canaveral, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Silna Health",
+        "id": "cef21a03-a5d0-4f38-9956-a0132356089d",
+        "title": "AI Deployment Analyst",
+        "active": true,
+        "date_updated": 1796742370,
+        "date_posted": 1796688000,
+        "url": "https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11/application?embed=true",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Silna-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "a55e4844-4169-43c8-9491-237fc3cf74f5",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796742370,
+        "date_posted": 1796688000,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077468",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huntington Bancshares",
+        "id": "4c3f5874-5063-466a-ba6e-e11767023839",
+        "title": "Technology Delivery Analyst",
+        "active": true,
+        "date_updated": 1796742370,
+        "date_posted": 1796688000,
+        "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077463",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Huntington-Bancshares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Harvard University",
+        "id": "38419c13-dd3d-40ef-805a-fcf465f90867",
+        "title": "Data Analyst",
+        "active": true,
+        "date_updated": 1796745430,
+        "date_posted": 1796741573,
+        "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017306026",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Harvard-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Chubb",
+        "id": "13fb5e80-f22c-4b62-952c-4b89814f72dd",
+        "title": "Business Data Scientist",
+        "active": true,
+        "date_updated": 1796745066,
+        "date_posted": 1796745044,
+        "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39199",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Chubb",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "PNC Financial Services",
+        "id": "2b485fda-24ff-4937-8490-b1731b830d27",
+        "title": "Data Modeling and Analytics Development Program Analyst/Associate",
+        "active": true,
+        "date_updated": 1796744906,
+        "date_posted": 1796688000,
+        "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Development-Program-Analyst-Associate_R243874",
+        "locations": [
+            "Tysons, VA",
+            "Pittsburgh, PA",
+            "East Brunswick, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/PNC-Financial-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "57f48db6-2a88-4819-a0bc-f9b3155bf926",
+        "title": "Operations Analyst",
+        "active": true,
+        "date_updated": 1796744527,
+        "date_posted": 1796688000,
+        "url": "https://careers-gdms.icims.com/jobs/87050/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amdocs",
+        "id": "81e3208a-53b3-40e8-9c1e-19946d5d773a",
+        "title": "Graduate Software Engineer - Java - Linux",
+        "active": true,
+        "date_updated": 1796743998,
+        "date_posted": 1796743851,
+        "url": "https://amdocs.eightfold.ai/careers/job/563431015330968",
+        "locations": [
+            "Brampton, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Amdocs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "8419dea0-3722-40aa-b291-ea948ff7ecdc",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796743824,
+        "date_posted": 1796688000,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01874693",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Intel",
+        "id": "7fc53080-1634-49c1-a965-271946f618fd",
+        "title": "Design Verification Engineer",
+        "active": true,
+        "date_updated": 1796746006,
+        "date_posted": 1796688000,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288930",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Iowa State University",
+        "id": "b71331ac-4c71-40e0-937d-5f6f23d358c1",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1796745829,
+        "date_posted": 1796688000,
+        "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20304",
+        "locations": [
+            "Ames, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/Iowa-State-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Finastra",
+        "id": "1f5d85a5-73a4-4681-a032-d86420cf4482",
+        "title": "Associate AI Engineer",
+        "active": true,
+        "date_updated": 1796745798,
+        "date_posted": 1796688000,
+        "url": "https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Finastra",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nike",
+        "id": "3ed8f7f6-65d3-4b64-bc65-8563f8e61060",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1796745670,
+        "date_posted": 1796688000,
+        "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294",
+        "locations": [
+            "Beaverton, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Nike",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
