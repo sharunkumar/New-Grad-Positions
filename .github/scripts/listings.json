@@ -1,46 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Northumbria University",
-        "id": "bdc0a0d6-e899-4815-963c-144ad2bfb399",
-        "title": "KTP Associate: Software and Analytics Specialist",
-        "active": false,
-        "date_updated": 1777021450,
-        "date_posted": 1777021254,
-        "url": "https://fa-etnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4035",
-        "locations": [
-            "Newcastle upon Tyne, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Northumbria-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Susquehanna International Group (SIG)",
-        "id": "f6330022-551c-4e0a-a098-747bdf19dd1a",
-        "title": "Fixed Income Trading Analyst - Early Careers",
-        "active": false,
-        "date_updated": 1777021561,
-        "date_posted": 1777021387,
-        "url": "https://careers-sig.icims.com/jobs/10827/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Susquehanna",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Analog Devices",
         "id": "9ababd6f-46cf-434c-899e-528035093d73",
@@ -25127,29 +25087,6 @@
             "Dallas, TX"
         ],
         "company_url": "https://simplify.jobs/c/d4492fc5-db95-4fdf-826c-5b9d88acc1a1",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Anthropic",
-        "id": "e017280c-734c-4023-945e-28d06b72676c",
-        "title": "Anthropic Fellows Program - Institute Fellows - Economics & Policy",
-        "active": false,
-        "date_updated": 1779153121,
-        "date_posted": 1777010708,
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
-        "locations": [
-            "London, UK",
-            "SF",
-            "Ontario, Canada",
-            "Berkeley, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Anthropic",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -137560,7 +137497,7 @@
         "company_name": "NewsBreak",
         "id": "e3baf487-91f1-4382-825c-a0b8cbdd9ea8",
         "title": "Applied AI Engineer New Grad - Advertising Agents",
-        "active": true,
+        "active": false,
         "date_updated": 1785201994,
         "date_posted": 1785201708,
         "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4700278006",
@@ -196271,7 +196208,7 @@
         "company_name": "NewsBreak",
         "id": "f185aabd-bbe9-4554-8a62-fe6dfe0deff2",
         "title": "Applied AI Engineer - Advertising Agents",
-        "active": true,
+        "active": false,
         "date_updated": 1787649329,
         "date_posted": 1781734446,
         "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4690262006",
@@ -230825,7 +230762,7 @@
         "company_name": "Domino's",
         "id": "a9ebc0e6-faa2-45a6-9574-034918f9ee80",
         "title": "Customer Service Representative",
-        "active": true,
+        "active": false,
         "date_updated": 1788657669,
         "date_posted": 1788657585,
         "url": "https://jobs.smartrecruiters.com/Dominos/744000147654929",
@@ -246178,7 +246115,7 @@
         "company_name": "Booz Allen",
         "id": "7dff0b00-236d-4f26-8a29-058f5efe4fcb",
         "title": "Hardware Test Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1789769531,
         "date_posted": 1789689600,
         "url": "https://bah.wd1.myworkdayjobs.com/Confidential/job/Rome-NY/Hardware-Test-Engineer_R0249841",
@@ -303112,7 +303049,7 @@
         "company_name": "Bass Pro Shops",
         "id": "c760016f-d540-4982-8d2f-26a62165a988",
         "title": "Product Specialist Apparel",
-        "active": true,
+        "active": false,
         "date_updated": 1793322579,
         "date_posted": 1793232000,
         "url": "https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/Product-Specialist-Apparel_R271531",
@@ -339117,7 +339054,7 @@
         "company_name": "NewsBreak",
         "id": "30d421c1-f252-4d69-9998-3be162101161",
         "title": "Data Infrastructure Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1796169688,
         "date_posted": 1796169190,
         "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
