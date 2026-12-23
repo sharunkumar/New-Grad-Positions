@@ -1,47 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "RTX",
-        "id": "778db0b1-5a54-43fe-9d59-fb02905f19ab",
-        "title": "Software Engineer 1",
-        "active": false,
-        "date_updated": 1777269249,
-        "date_posted": 1777266706,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-FULTON-8170--8170-Maple-Lawn-Blvd--MAPLE-LAWN-Ste-190-200--300/Software-Engineer-I--Onsite-_01840846",
-        "locations": [
-            "Fulton, MD"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "KLA",
-        "id": "35c18a82-b472-47bb-85a9-013652def5d6",
-        "title": "Senior AI Engineer",
-        "active": false,
-        "date_updated": 1777268881,
-        "date_posted": 1777266660,
-        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Senior-AI-Engineer_2636323",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/KLA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "KLA Corporation",
         "id": "762d4d8e-9069-433c-8141-069ac4e97de1",
@@ -60,26 +19,6 @@
             "Bachelor's",
             "Master's",
             "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Uber",
-        "id": "d62d3de7-401c-47a8-bbe7-6f823a9466d9",
-        "title": "Software Engineer 2",
-        "active": false,
-        "date_updated": 1777269357,
-        "date_posted": 1777266573,
-        "url": "https://www.uber.com/global/en/careers/list/158888/",
-        "locations": [
-            "Sunnyvale, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Uber",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -39958,7 +39897,7 @@
         "company_name": "Virtu Financial",
         "id": "f65657ff-9f42-4256-ac69-c3a4b36628ea",
         "title": "Software Engineer - Desktop Frontend Developer - C#/Winforms",
-        "active": false,
+        "active": true,
         "date_updated": 1779948920,
         "date_posted": 1777932683,
         "url": "https://job-boards.greenhouse.io/virtu/jobs/8516902002",
@@ -53056,7 +52995,7 @@
         "company_name": "Tesla",
         "id": "bec609da-553d-44eb-86bf-8d2ed96264de",
         "title": "Data Collection Operator - Optimus",
-        "active": true,
+        "active": false,
         "date_updated": 1780824369,
         "date_posted": 1780824026,
         "url": "https://www.tesla.com/careers/search/job/271843",
@@ -109164,7 +109103,7 @@
         "company_name": "Microsoft",
         "id": "3aa50c82-9381-4d06-bbd0-5f063ed38312",
         "title": "Software Engineer",
-        "active": false,
+        "active": true,
         "date_updated": 1784190873,
         "date_posted": 1784106196,
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
@@ -225579,7 +225518,7 @@
         "company_name": "Amazon",
         "id": "e78d8db1-0336-4670-aa71-5b51a2f8ad60",
         "title": "Software Development Engineer - AWS Data Services",
-        "active": true,
+        "active": false,
         "date_updated": 1788499081,
         "date_posted": 1778191356,
         "url": "https://amazon.jobs/en/jobs/10414316/software-development-engineer-aws-data-services-2026-us",
@@ -298564,7 +298503,7 @@
         "company_name": "S&P Global",
         "id": "2598ba6a-238d-4150-9ce0-3d34ef2fb37f",
         "title": "Investment Reporting Specialist - Quantitative Analysis",
-        "active": true,
+        "active": false,
         "date_updated": 1793237652,
         "date_posted": 1793232000,
         "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Guernsey-GG/Specialist--Quantitative-Analysis_332357-1",
@@ -299707,7 +299646,7 @@
         "company_name": "UtiliSave",
         "id": "3708ca93-5d5b-4e4a-b5a7-24888d41515e",
         "title": "Forensic Regulatory Data Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1793312821,
         "date_posted": 1793312679,
         "url": "https://apply.workable.com/utilisave-llc-1/j/9ED27658CC/apply",
@@ -325596,7 +325535,7 @@
         "company_name": "Honeywell Aerospace",
         "id": "d1ff3811-40e9-4c27-bea2-4157e6878b14",
         "title": "Hardware Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1795159878,
         "date_posted": 1795159684,
         "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/126722",
@@ -327632,7 +327571,7 @@
         "company_name": "Tesla",
         "id": "8a87ec30-d332-4788-beaf-d8fe3b0ef037",
         "title": "Data Collection Operator - Optimus",
-        "active": true,
+        "active": false,
         "date_updated": 1795228743,
         "date_posted": 1795228676,
         "url": "https://www.tesla.com/careers/search/job/266837",
@@ -330074,7 +330013,7 @@
         "company_name": "Dell Technologies",
         "id": "2565567e-75a7-4ed1-9ff8-0a0d63006997",
         "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-        "active": true,
+        "active": false,
         "date_updated": 1795567880,
         "date_posted": 1795567731,
         "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999",
@@ -340086,7 +340025,7 @@
         "company_name": "S&P Global",
         "id": "f26f5d3f-6e49-4c8b-bc75-a77dd656abb1",
         "title": "OTC Derivatives Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796339359,
         "date_posted": 1796339176,
         "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/OTC-Derivatives-Analyst_331927-1",
@@ -358062,7 +358001,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "d47aed2b-a792-486b-be48-a1105a9843bd",
         "title": "AI Engineer Associate",
-        "active": false,
+        "active": true,
         "date_updated": 1797678368,
         "date_posted": 1797638400,
         "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1",
@@ -359922,6 +359861,314 @@
             "Redmond, WA"
         ],
         "company_url": "https://simplify.jobs/c/Centific",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Centene",
+        "id": "c2acfb07-e37f-4305-9836-d698d698550d",
+        "title": "Data Analyst 1 Healthcare Analytics",
+        "active": true,
+        "date_updated": 1797982041,
+        "date_posted": 1797897600,
+        "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Data-Analyst-I-Healthcare-Analytics_1676622-1",
+        "locations": [
+            "Florida",
+            "Remote in USA",
+            "North Carolina",
+            "Missouri"
+        ],
+        "company_url": "https://simplify.jobs/c/Centene",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NVIDIA",
+        "id": "d7f77a23-ce75-47a4-8cf4-c9f143a06fc4",
+        "title": "Software Engineer New Grad - Full Stack",
+        "active": true,
+        "date_updated": 1797981878,
+        "date_posted": 1797897600,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Walmart",
+        "id": "b149d489-dd14-464b-8780-d1906992e426",
+        "title": "Analyst 1 - Business Analysis and Insights, Health and Wellness Non-Store Operations",
+        "active": true,
+        "date_updated": 1797981696,
+        "date_posted": 1797897600,
+        "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-ORLANDO-05315-WM-ON-CAMPUSRX-FACILITIES/XMLNAME--USA--Analyst-I--Business-Analysis-and-Insights---Health-and-Wellness-Non-Store-Operations--On-site---Call-Center--_R-2745635",
+        "locations": [
+            "Orlando, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Walmart",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Illinois Secretary of State",
+        "id": "9ed945b6-055b-4873-8eb3-156220c1c1c0",
+        "title": "Information Systems Technician 1",
+        "active": true,
+        "date_updated": 1797981141,
+        "date_posted": 1797980985,
+        "url": "https://ilsos.applytojob.com/apply/HssYxrGboH/Information-Systems-Technician-I",
+        "locations": [
+            "Springfield, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Illinois-Secretary-Of-State",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Steigerwaldt Land Services",
+        "id": "a2be2dd7-154d-4f9c-92b2-3d232cc5f2ad",
+        "title": "Forest Inventory Technician",
+        "active": true,
+        "date_updated": 1797980766,
+        "date_posted": 1797980675,
+        "url": "https://steigerwaldt.bamboohr.com/careers/328/",
+        "locations": [
+            "Tomahawk, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Steigerwaldt-Land-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "f611ea58-154b-46b4-b432-75ce50130362",
+        "title": "Software Engineer Early Career - AWS Data Services",
+        "active": true,
+        "date_updated": 1797980851,
+        "date_posted": 1797980619,
+        "url": "https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
+        "locations": [
+            "Boston, MA",
+            "Seattle, WA",
+            "Austin, TX",
+            "Arlington County, Arlington, VA",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "cbd375d7-0821-4daa-b2e7-8a8fbbe05a40",
+        "title": "Electrical Engineer - Optical Inter-Satellite Link",
+        "active": true,
+        "date_updated": 1797980766,
+        "date_posted": 1797980652,
+        "url": "https://amazon.jobs/en/jobs/10635439/electrical-engineer-amazon-leo-optical-inter-satellite-link",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tangram Flex",
+        "id": "6c4b22ee-51ba-421a-9de9-085ca84deb26",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1797983823,
+        "date_posted": 1797983788,
+        "url": "https://tangramflex.bamboohr.com/careers/157/",
+        "locations": [
+            "Dayton, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Tangram-Flex",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SciTec",
+        "id": "bab3adb2-92e5-4b4f-a7bd-3a93d56322c1",
+        "title": "Associate / Staff Analyst for Mission Data Processing",
+        "active": true,
+        "date_updated": 1797983101,
+        "date_posted": 1797983079,
+        "url": "https://apply.workable.com/scitec/j/F84DC847F6/apply",
+        "locations": [
+            "Boulder, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/SciTec",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASRC Federal",
+        "id": "55bf01fc-9cca-4f3d-bfe8-15aff8bb8efe",
+        "title": "Geospatial Technician 1",
+        "active": true,
+        "date_updated": 1797982977,
+        "date_posted": 1797915600,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33185",
+        "locations": [
+            "Suitland-Silver Hill, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASRC Federal",
+        "id": "bc724f3c-03ba-464e-95c5-7b014d9e12f1",
+        "title": "Geospatial Technician 1",
+        "active": true,
+        "date_updated": 1797982978,
+        "date_posted": 1797915600,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33181",
+        "locations": [
+            "Suitland-Silver Hill, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "WPP Media",
+        "id": "917b05e8-828a-49c8-84b4-72a01f742df5",
+        "title": "Analyst \u2013 Marketing Science & Analytics",
+        "active": true,
+        "date_updated": 1797982382,
+        "date_posted": 1797979686,
+        "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5171231008",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/WPP-Media",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Medicus Economics",
+        "id": "3c1aa662-1da8-43e9-8e8b-693c81c854a6",
+        "title": "Early-Career Health Data Analyst Using R",
+        "active": true,
+        "date_updated": 1797982220,
+        "date_posted": 1797982098,
+        "url": "https://medicuseconomics.bamboohr.com/careers/66/",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Medicus-Economics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Zendrop",
+        "id": "d66cd60d-b39a-4db1-a633-63220427b693",
+        "title": "AI-First Fullstack Developer \u2013 Early Career",
+        "active": true,
+        "date_updated": 1797984002,
+        "date_posted": 1797983988,
+        "url": "https://zendrop.bamboohr.com/careers/53/",
+        "locations": [
+            "West Palm Beach, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Zendrop",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Iowa State University",
+        "id": "18acb3ba-d391-4e79-9cb3-69d162301d5a",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1797984040,
+        "date_posted": 1797897600,
+        "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451",
+        "locations": [
+            "Ames, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/Iowa-State-University",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
