@@ -1,63 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Comcast",
-        "id": "c3a225c7-2966-4c42-9728-1f5f55f47aca",
-        "title": "Support Engineer",
-        "active": false,
-        "date_updated": 1777356541,
-        "date_posted": 1777356443,
-        "url": "https://comcast.wd5.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Support-Engineer---FreeWheel_R435453",
-        "locations": [
-            "Reston, VA",
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Comcast",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Robert Bosch Venture Capital",
-        "id": "d17783fb-2544-49fb-abf7-1a6a27b2d4d6",
-        "title": "Data Solutions / Business Improvements Analyst \u2013 Graduate",
-        "active": false,
-        "date_updated": 1777367161,
-        "date_posted": 1777366992,
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123365870",
-        "locations": [
-            "Stratford-upon-Avon, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Bosch",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Vertiv",
-        "id": "3dbda926-b53b-4b5e-8a8b-c761918d7bba",
-        "title": "Test Team Operative/Technician",
-        "active": false,
-        "date_updated": 1777367161,
-        "date_posted": 1777367033,
-        "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20271143",
-        "locations": [
-            "Londonderry, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Vertiv",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Andrew Morgan",
         "id": "9848f0dc-e23b-461b-b8c7-e80f7ff1f624",
@@ -287412,7 +287355,7 @@
         "company_name": "Ema",
         "id": "119fc4cb-f9b7-4e2f-b40e-0a1885e0aa33",
         "title": "AI Resident",
-        "active": true,
+        "active": false,
         "date_updated": 1792766470,
         "date_posted": 1790893309,
         "url": "https://jobs.ashbyhq.com/ema/c6ec72b0-dce1-422c-895f-9f22c4762a76/application?embed=true",
@@ -312873,7 +312816,7 @@
         "company_name": "Shield AI",
         "id": "a30d1d5c-8782-400c-b224-073781eec8ae",
         "title": "Engineer 1 New Grad - Electrical Integration & Test",
-        "active": false,
+        "active": true,
         "date_updated": 1794362946,
         "date_posted": 1792540800,
         "url": "https://jobs.ashbyhq.com/shield/278bdf33-85f0-49ab-a448-567e7e362ca2/application?embed=true",
@@ -313161,7 +313104,7 @@
         "company_name": "Shield AI",
         "id": "0c74a352-4296-467a-9bcb-81c9ed7c8465",
         "title": "Engineer 1 New Grad - Software Integration",
-        "active": true,
+        "active": false,
         "date_updated": 1794362890,
         "date_posted": 1793750400,
         "url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true",
@@ -316779,7 +316722,7 @@
         "company_name": "Shield AI",
         "id": "dcad63ca-676a-4159-a102-8c42f2d872c5",
         "title": "Software Engineer 1 New Grad",
-        "active": false,
+        "active": true,
         "date_updated": 1794565125,
         "date_posted": 1794528000,
         "url": "https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527/application?embed=true",
@@ -322113,7 +322056,7 @@
         "company_name": "E.ON Next",
         "id": "8894cd4e-a3f7-4c90-a0ae-9e561bec531d",
         "title": "Technical Development Technician",
-        "active": false,
+        "active": true,
         "date_updated": 1795074306,
         "date_posted": 1794960000,
         "url": "https://eonnext.wd3.myworkdayjobs.com/EON_Next_Careers/job/Wednesbury-Depot/Technical-Development-Technician_JR104291-2",
@@ -326805,7 +326748,7 @@
         "company_name": "Shield AI",
         "id": "fc715e2c-6fea-4801-9eac-1b9b6f433b3e",
         "title": "Software Engineer 1 - Hardware Test",
-        "active": true,
+        "active": false,
         "date_updated": 1795478275,
         "date_posted": 1787616000,
         "url": "https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc/application?embed=true",
@@ -338333,7 +338276,7 @@
         "company_name": "Etched",
         "id": "a514620e-895d-4d1e-82ac-dc7b3541f517",
         "title": "Lab Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1796380562,
         "date_posted": 1785979133,
         "url": "https://jobs.ashbyhq.com/etched/7349bab7-ab3a-4943-8e78-645148304b0e/application?embed=true",
@@ -344531,7 +344474,7 @@
         "company_name": "AgentDynamics",
         "id": "7a807123-bbcf-4525-8db3-a33cf5d241fc",
         "title": "Forward Deployed Software Engineer \u2013 Early Career",
-        "active": true,
+        "active": false,
         "date_updated": 1796901662,
         "date_posted": 1796860800,
         "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true",
@@ -347634,7 +347577,7 @@
         "company_name": "Boskalis",
         "id": "c84653b9-1f84-41a8-8a97-13ced87bec67",
         "title": "Workshop Technician - Electronics",
-        "active": true,
+        "active": false,
         "date_updated": 1797262742,
         "date_posted": 1797260112,
         "url": "https://jobs.smartrecruiters.com/Boskalis/744000166969579",
@@ -353625,7 +353568,7 @@
         "company_name": "Nike",
         "id": "70f915b6-6bbc-41e0-b080-0c87d71f27b3",
         "title": "Software Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797537652,
         "date_posted": 1797465600,
         "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041",
@@ -358938,6 +358881,199 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lilac Solutions",
+        "id": "17ab38bf-40f6-40f0-be3f-313e9c8c4654",
+        "title": "Applied AI Engineer",
+        "active": true,
+        "date_updated": 1798106993,
+        "date_posted": 1798106801,
+        "url": "https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
+        "locations": [
+            "Berkeley, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lilac-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "9b2f86a1-f316-46c9-a13f-5878390ee0e0",
+        "title": "Software Engineer 1 - Commerce",
+        "active": true,
+        "date_updated": 1798107870,
+        "date_posted": 1794365327,
+        "url": "https://amazon.jobs/en/jobs/10599912/software-engineer-i-commerce",
+        "locations": [
+            "Seattle, WA",
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "8878ddd1-1e49-42ed-bfb2-82a00cd15970",
+        "title": "ASIC Engineer 1",
+        "active": true,
+        "date_updated": 1798107326,
+        "date_posted": 1792720222,
+        "url": "https://amazon.jobs/en/jobs/10558918/asic-engineer-i-annapurna-labs-early-career-2027",
+        "locations": [
+            "Seattle, WA",
+            "Austin, TX",
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Nimble Robotics",
+        "id": "6c797693-8552-44a6-9b4b-f5c7b9ac34f9",
+        "title": "Forward Deployed Robotics Engineer",
+        "active": true,
+        "date_updated": 1798106434,
+        "date_posted": 1792101854,
+        "url": "https://nimble.ai/careers?gh_jid=4453394009",
+        "locations": [
+            "Cypress, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Nimble-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "b0151780-3626-4e59-8346-81bd39748cda",
+        "title": "Systems Development Engineer",
+        "active": true,
+        "date_updated": 1798108410,
+        "date_posted": 1797030792,
+        "url": "https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
+        "locations": [
+            "Seattle, WA",
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "ClearSpace",
+        "id": "b3bd372a-d89e-445a-80f6-3ecdc12ef078",
+        "title": "Associate Electrical System Engineer",
+        "active": true,
+        "date_updated": 1798108741,
+        "date_posted": 1796122931,
+        "url": "https://clearspace.bamboohr.com/careers/109/",
+        "locations": [
+            "Luxembourg",
+            "Switzerland",
+            "United Kingdom"
+        ],
+        "company_url": "https://simplify.jobs/c/ClearSpace-Today",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Dynamics Information Technology",
+        "id": "0c071038-d579-49bb-b55c-ab016f9cf005",
+        "title": "Software Engineer Junior",
+        "active": true,
+        "date_updated": 1798113263,
+        "date_posted": 1798070400,
+        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379-1",
+        "locations": [
+            "Tampa, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/GDIT",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Deluxe Media",
+        "id": "2810c644-a759-4d73-83c3-e04f2baf4ea1",
+        "title": "Junior Data Scientist",
+        "active": true,
+        "date_updated": 1798115064,
+        "date_posted": 1798070400,
+        "url": "https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016580",
+        "locations": [
+            "London, UK",
+            "Germany",
+            "United Kingdom"
+        ],
+        "company_url": "https://simplify.jobs/c/Deluxe-Media",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Micron Technology",
+        "id": "f97c26b5-b723-4fbb-b602-917e105569cf",
+        "title": "Engineer New Grad - Advanced Packaging Development, Design Enablement & Layout",
+        "active": true,
+        "date_updated": 1798118299,
+        "date_posted": 1796256000,
+        "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Engineer--Advanced-Packaging-Development---Design-Enablement---Layout_JR119541-1",
+        "locations": [
+            "Boise, ID"
+        ],
+        "company_url": "https://simplify.jobs/c/Micron-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     }
 ]
