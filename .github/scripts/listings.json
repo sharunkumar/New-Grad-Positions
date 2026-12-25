@@ -1,69 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "ICF International",
-        "id": "7f60e73c-5f31-4924-bd49-5be38f1c9bf9",
-        "title": "Associate Salesforce Help Desk Analyst",
-        "active": false,
-        "date_updated": 1777424761,
-        "date_posted": 1777424705,
-        "url": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Associate-Salesforce-Help-Desk-Analyst--Remote--TT_R2601492",
-        "locations": [
-            "Reston, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/ICF-International",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Akuna Capital University",
-        "id": "fabc45c2-5cc5-4891-bb61-145cdd6b0c7e",
-        "title": "Junior Quantitative Researcher - Prediction Markets",
-        "active": false,
-        "date_updated": 1777424761,
-        "date_posted": 1777424759,
-        "url": "https://www.akunacapital.com/careers/job/7863348/?gh_jid=7863348",
-        "locations": [
-            "Chicago, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Akuna-Capital-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Intertek",
-        "id": "829121e5-c71f-4554-b55b-d96ddf392c78",
-        "title": "Engineer - Electrical Safety",
-        "active": false,
-        "date_updated": 1777425086,
-        "date_posted": 1777424755,
-        "url": "https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/14627",
-        "locations": [
-            "Plano, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Intertek",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "Fireworks AI",
         "id": "6460dfb3-ab86-4757-b345-032cebc6e1a8",
@@ -2461,27 +2398,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "ce48ddb5-e8b7-4b5f-a82f-62cc7945f2b7",
-        "title": "Research Scientist - Tiktok Recommendation - Nextgen LLM",
-        "active": true,
-        "date_updated": 1777622221,
-        "date_posted": 1777425028,
-        "url": "https://lifeattiktok.com/search/7633605978976520453",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "PhD"
         ]
     },
     {
@@ -277703,7 +277619,7 @@
         "company_name": "Magna",
         "id": "a864bebf-e087-4574-860e-29229283a0fd",
         "title": "Junior AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792505920,
         "date_posted": 1792454400,
         "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Troy-Michigan-US/Junior-AI-Enigneer_R00266828-1",
@@ -298689,7 +298605,7 @@
         "company_name": "Broadcom",
         "id": "ae6baad0-3a12-4b53-b36b-6945784eaa54",
         "title": "Physical Design Engineer New Grad - ASIC Products Division (APD)",
-        "active": true,
+        "active": false,
         "date_updated": 1793408825,
         "date_posted": 1793318400,
         "url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R027516",
@@ -322044,7 +321960,7 @@
         "company_name": "Apple",
         "id": "eeb8a3d8-a05a-4abf-b269-e5682537a216",
         "title": "Engineer New Grad - Evolve - An Apple Services Rotation Program",
-        "active": true,
+        "active": false,
         "date_updated": 1795216391,
         "date_posted": 1795216305,
         "url": "https://jobs.apple.com/en-us/details/200695965",
@@ -340845,7 +340761,7 @@
         "company_name": "MetroStar",
         "id": "16d15172-a33e-465c-8d23-095d0910da42",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1796772601,
         "date_posted": 1796759063,
         "url": "https://metrostar.com/job-post/?gh_jid=8228702003",
@@ -352515,7 +352431,7 @@
         "company_name": "BNY",
         "id": "ae9dd466-2e6b-4902-a67b-c2ff7e7b75c4",
         "title": "Associate Full-Stack Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797610193,
         "date_posted": 1797610123,
         "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367",
@@ -357534,5 +357450,226 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Luther Seminary",
+        "id": "d5e28ecd-9c69-4b25-a50d-6e1fdaa0b9a2",
+        "title": "Institutional Research Analyst",
+        "active": true,
+        "date_updated": 1798154675,
+        "date_posted": 1798154603,
+        "url": "https://ats.rippling.com/luther-seminary-job-board/jobs/f254d252-0b86-4a62-8e92-ba5e12ec41f3",
+        "locations": [
+            "St Paul, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Luther-Seminary",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Welocalize",
+        "id": "8a5f28f3-5805-4926-a38d-c8343643d7b5",
+        "title": "Robotics Teleoperator",
+        "active": true,
+        "date_updated": 1798153779,
+        "date_posted": 1798070400,
+        "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Project-Dorado---Robotics-Teleoperator_R0008165",
+        "locations": [
+            "California"
+        ],
+        "company_url": "https://simplify.jobs/c/Welocalize",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nova Biomedical",
+        "id": "508b2abd-c90b-447f-8804-f3826e073ed2",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798156126,
+        "date_posted": 1797957037,
+        "url": "https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/NovaBiomedical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tepa",
+        "id": "cb14e7cf-055b-4eff-9e10-ec0e6f3ef684",
+        "title": "Application Developer",
+        "active": true,
+        "date_updated": 1798155902,
+        "date_posted": 1797379200,
+        "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340",
+        "locations": [
+            "Alexandria, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tepa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Decision Technologies",
+        "id": "c09a7d6a-caaa-4820-98b7-82469a8a1b19",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1798155925,
+        "date_posted": 1798155822,
+        "url": "https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/Decision-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Skyeton",
+        "id": "7de77e2e-f66a-4c7d-b1b9-55f9dd376d67",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798157193,
+        "date_posted": 1798157080,
+        "url": "https://ats.rippling.com/skyeton-inc/jobs/e15ed58f-43d0-4db7-93ee-fbcddb80af6c",
+        "locations": [
+            "Fayetteville, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyeton",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Robertson, Anschutz, Schneid, Crane & Partners",
+        "id": "b5cf47bb-c128-4437-ba97-5f20a61c250f",
+        "title": "Entry Level Operations Support",
+        "active": true,
+        "date_updated": 1798157175,
+        "date_posted": 1798156995,
+        "url": "https://ats.rippling.com/raslegalgroup/jobs/4a31e9e5-93fa-41aa-831d-07a188939df0",
+        "locations": [
+            "Westbury, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Robertson-Anschutz-Schneid-Crane-Partners",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "ce48ddb5-e8b7-4b5f-a82f-62cc7945f2b7",
+        "title": "Research Scientist - Tiktok Recommendation, Nextgen LLM, Global Frontier Tech Recruitment Program, 2027 Start, PhD",
+        "active": true,
+        "date_updated": 1796976362,
+        "date_posted": 1781503903,
+        "url": "https://lifeattiktok.com/search/7633605978976520453",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Inovonics",
+        "id": "e59971d5-7451-4672-95e6-6ff02e0dece8",
+        "title": "Manufacturing Test Engineer",
+        "active": true,
+        "date_updated": 1798164958,
+        "date_posted": 1798164818,
+        "url": "https://recruiting.ultipro.com/rop1001roper/JobBoard/c816fd0e-4c92-4fcf-bf2a-68a0fb087430/OpportunityDetail?opportunityId=6cbe35ce-442e-4d9d-93dc-77fd578d6c23",
+        "locations": [
+            "Westminster, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Inovonics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Hilco Vision",
+        "id": "39849732-de6e-4626-a82a-febc885cf4cb",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1798167421,
+        "date_posted": 1798167378,
+        "url": "https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail?opportunityId=a0713054-7c77-467f-b366-12ae1e3871ad",
+        "locations": [
+            "Mansfield, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hilco-Vision",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cattron",
+        "id": "ba1f5719-7fd3-4cd2-a1e6-8dd46bd58c18",
+        "title": "Electronic Service Technician",
+        "active": true,
+        "date_updated": 1798168323,
+        "date_posted": 1798168205,
+        "url": "https://recruiting.ultipro.com/LAI1003LCHI/JobBoard/3be07688-9bb4-488e-8dea-28c399b45530/OpportunityDetail?opportunityId=5f7df86a-f359-49c6-8ee7-405407c502ac",
+        "locations": [
+            "Warren, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Cattron",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
     }
 ]
