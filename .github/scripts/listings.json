@@ -1,69 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "Fireworks AI",
-        "id": "6460dfb3-ab86-4757-b345-032cebc6e1a8",
-        "title": "Associate Product Manager",
-        "active": false,
-        "date_updated": 1777443302,
-        "date_posted": 1777443286,
-        "url": "https://job-boards.greenhouse.io/fireworksai/jobs/4235059009",
-        "locations": [
-            "San Mateo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Fireworks-AI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Welocalize",
-        "id": "0f13303e-f2f1-4e7f-b71c-15603aa14803",
-        "title": "Data Labeling Associate",
-        "active": false,
-        "date_updated": 1777453921,
-        "date_posted": 1777453889,
-        "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Data-Labeling-Associate_R0007638",
-        "locations": [
-            "SF",
-            "Remote in USA",
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Welocalize",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "MBDA",
-        "id": "7e87997e-37e9-4dd0-a92d-8538385b6870",
-        "title": "Electronics Technician - Calibration & Maintenance",
-        "active": false,
-        "date_updated": 1777454101,
-        "date_posted": 1777454051,
-        "url": "https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Stevenage/Electronics-Technician---Calibration---Maintenance_R35819",
-        "locations": [
-            "Letchworth Garden City, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/MBDA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "BlueCross BlueShield of South Carolina",
         "id": "0ffd31fb-7064-498f-a880-95c4cb17d90b",
@@ -27424,26 +27361,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Quest Global",
-        "id": "9ad95b14-c800-46b1-bb2b-13564a60d514",
-        "title": "Process Engineering Technician",
-        "active": false,
-        "date_updated": 1779829562,
-        "date_posted": 1777453685,
-        "url": "https://careers.quest-global.com/global/en/job/P-118226",
-        "locations": [
-            "Derby, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Quest-Global",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -99646,24 +99563,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "xAI",
-        "id": "e447124e-8631-4087-b1be-9c4e9c72a118",
-        "title": "AI Tutor Russian",
-        "active": false,
-        "date_updated": 1783981583,
-        "date_posted": 1777442701,
-        "url": "https://job-boards.greenhouse.io/xai/jobs/5123528007",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/XAI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Coherent ",
         "id": "795ce1f8-b4b1-4f7b-a7f3-f02c7d6715a9",
@@ -156361,7 +156260,7 @@
         "company_name": "TikTok",
         "id": "65374907-a79c-4477-928a-78fd06e99828",
         "title": "Backend Software Engineer Graduate - Privacy and Security - Product",
-        "active": true,
+        "active": false,
         "date_updated": 1786065661,
         "date_posted": 1786065502,
         "url": "https://lifeattiktok.com/search/7670387719826786565",
@@ -167962,7 +167861,7 @@
         "company_name": "TikTok",
         "id": "ae31bcf5-3524-4c9f-8b9e-361d60f9fa17",
         "title": "Backend Software Engineer New Grad - Creator Strategy",
-        "active": true,
+        "active": false,
         "date_updated": 1786583453,
         "date_posted": 1786583338,
         "url": "https://lifeattiktok.com/search/7672976491146004741",
@@ -246924,7 +246823,7 @@
         "company_name": "ASSA ABLOY",
         "id": "fd142f32-50e4-4408-92a1-f7ecf19afe7d",
         "title": "AI Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1790374145,
         "date_posted": 1790374003,
         "url": "https://assaabloy.jobs2web.com/job/Austin-AI-Scientist-TX-78753/1441539933/?ats=successfactors",
@@ -344011,7 +343910,7 @@
         "company_name": "Manulife Financial",
         "id": "00e6ad32-f069-48b3-b151-c77a4d0ff52b",
         "title": "Graduate Recruitment Opportunities - Technology",
-        "active": true,
+        "active": false,
         "date_updated": 1797004812,
         "date_posted": 1796947200,
         "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Graduate-Recruitment-Opportunities--GRO----Technology_JR26120251",
@@ -354112,7 +354011,7 @@
         "company_name": "RTX",
         "id": "f67c0acf-97b3-4183-90bb-1cae790e81e3",
         "title": "Software Engineer New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1797868803,
         "date_posted": 1797811200,
         "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343",
@@ -356383,7 +356282,7 @@
         "company_name": "Intel",
         "id": "c92b03ed-74a4-4dfa-8a11-a94115e1a90a",
         "title": "GPU Software Development Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1798054974,
         "date_posted": 1797984000,
         "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324",
@@ -357477,7 +357376,7 @@
         "company_name": "Welocalize",
         "id": "8a5f28f3-5805-4926-a38d-c8343643d7b5",
         "title": "Robotics Teleoperator",
-        "active": true,
+        "active": false,
         "date_updated": 1798153779,
         "date_posted": 1798070400,
         "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/CA-Client-Field-Office-San-Fran-Bay-Area/Project-Dorado---Robotics-Teleoperator_R0008165",
@@ -357671,5 +357570,104 @@
         "degrees": [
             "Associate's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Atlantic Bay Mortgage Group",
+        "id": "8e07e3cb-d68c-4970-9f6e-7ad7f27dacb7",
+        "title": "AI Solutions Consultant",
+        "active": true,
+        "date_updated": 1798193344,
+        "date_posted": 1798193267,
+        "url": "https://abmgrp.rec.pro.ukg.net/ATL1013ABMG/JobBoard/011a3f2d-a5cb-41dd-9381-960336b9c020/OpportunityDetail?opportunityId=1d021dde-3802-409e-b5ed-fbecbde9a7a0",
+        "locations": [
+            "Virginia Beach, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Atlantic-Bay-Mortgage-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Deaconess Health System",
+        "id": "0a63f714-9241-4569-8a09-b1c20f72f33e",
+        "title": "Practice Coordinator - Benefit Solutions",
+        "active": true,
+        "date_updated": 1798197727,
+        "date_posted": 1798197569,
+        "url": "https://deaconess.rec.pro.ukg.net/DEA1005DEAC/JobBoard/a1f943e7-8d4d-4348-bf5e-4664f78d3abb/OpportunityDetail?opportunityId=f51d2eb2-53f5-4c7e-8a38-92e412e064c8",
+        "locations": [
+            "Evansville, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Deaconess-Health-System",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Stanford University",
+        "id": "7dc6ab08-3495-478a-91db-dd599e37b704",
+        "title": "Predoctoral Research Fellow",
+        "active": true,
+        "date_updated": 1798197488,
+        "date_posted": 1798197415,
+        "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201190",
+        "locations": [
+            "Stanford, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Stanford-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stanford University",
+        "id": "41c8c5bb-c67f-4195-b2bc-2ff49f502a20",
+        "title": "Research Data Analyst",
+        "active": true,
+        "date_updated": 1798197488,
+        "date_posted": 1798197411,
+        "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201819",
+        "locations": [
+            "Washington, DC",
+            "Stanford, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Stanford-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "University of Redlands",
+        "id": "b834bb52-72c2-420b-a033-e2403b06f83a",
+        "title": "Data Analyst - Inland Empire Mental Health Training & Integration Center",
+        "active": true,
+        "date_updated": 1798196581,
+        "date_posted": 1798196503,
+        "url": "https://recruiting2.ultipro.com/uni1089uor/JobBoard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/OpportunityDetail?opportunityId=d07f31ad-1d7f-4bcf-a763-786f2238a42c",
+        "locations": [
+            "Redlands, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Redlands",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
