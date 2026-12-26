@@ -1,164 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "General Dynamics",
-        "id": "c39b4286-d0fb-470b-ae4f-c07fe8b80e01",
-        "title": "Embedded Software Engineer",
-        "active": false,
-        "date_updated": 1777558378,
-        "date_posted": 1777558005,
-        "url": "https://careers-gdeb.icims.com/jobs/14993/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Groton, CT"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Depop",
-        "id": "304772b5-fd20-4392-beb0-df2ba3de1934",
-        "title": "Associate Engineer",
-        "active": false,
-        "date_updated": 1777558141,
-        "date_posted": 1777558094,
-        "url": "https://etsy.wd5.myworkdayjobs.com/Depop_Careers/job/London-UK/Associate-Engineer_JR5567",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Depop",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Pennsylvania State University",
-        "id": "cf28fd1d-34f6-42a3-a44e-124df8d34a5f",
-        "title": "Part-Time Graduate Research Assistant - Astronomy Department",
-        "active": false,
-        "date_updated": 1777559167,
-        "date_posted": 1777557987,
-        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Grad-Research-Assistant---Astronomy-Department_REQ_0000077981-1",
-        "locations": [
-            "State College, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Morgan Stanley",
-        "id": "688f0668-7d4c-4fb3-987b-c6959ce27a12",
-        "title": "Investment Analyst - Parametric",
-        "active": false,
-        "date_updated": 1777558861,
-        "date_posted": 1777558140,
-        "url": "https://ms.wd5.myworkdayjobs.com/private/job/Minneapolis-Minnesota-United-States-of-America/Investment-Analyst---Parametric_PT-JR036172",
-        "locations": [
-            "Minneapolis, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/Morgan-Stanley",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "United Parcel Service (UPS)",
-        "id": "bfa7508e-407a-4fad-8e2e-37907f954aaf",
-        "title": "Applications Developer",
-        "active": false,
-        "date_updated": 1777559041,
-        "date_posted": 1777558155,
-        "url": "https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/IN---TDC-1-IN110/Applications-Developer_R26009764",
-        "locations": [
-            "Indiana"
-        ],
-        "company_url": "https://simplify.jobs/c/United-Parcel-Service",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "SRI International",
-        "id": "64f084ea-7367-476e-8592-26b98d7917cc",
-        "title": "Software Engineer",
-        "active": false,
-        "date_updated": 1777558141,
-        "date_posted": 1777558081,
-        "url": "https://careers-sri.icims.com/jobs/6391/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Princeton, NJ"
-        ],
-        "company_url": "https://simplify.jobs/c/SRI-International",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "WPP Media",
-        "id": "1dd1def7-d379-410b-965d-7168d1294a29",
-        "title": "Investment Analyst",
-        "active": false,
-        "date_updated": 1777558681,
-        "date_posted": 1777558670,
-        "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5202941008",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/WPP-Media",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Trane Technologies",
-        "id": "82d3d0cc-caac-4b82-b450-2cf903e1f3e7",
-        "title": "Application Engineer 1",
-        "active": false,
-        "date_updated": 1777559176,
-        "date_posted": 1777558145,
-        "url": "https://careers.tranetechnologies.com/global/en/job/JR-2989",
-        "locations": [
-            "Milwaukee, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/Trane-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "The Boeing Company",
         "id": "ccfdf12f-b7a2-49c7-a873-070e101d9f76",
@@ -276031,24 +275873,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "Schonfeld",
-        "id": "9688e18b-53f3-4354-aea8-0f59f30f3431",
-        "title": "AI Engineer",
-        "active": true,
-        "date_updated": 1792487178,
-        "date_posted": 1777558638,
-        "url": "https://job-boards.greenhouse.io/schonfeld/jobs/7843962",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Schonfeld",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Saalex",
         "id": "fa86f83b-d953-4b1c-96dd-dfd4c96de55b",
         "title": "Junior Data Integrity Engineer - Avionics Software & Data Analysis",
@@ -337659,7 +337483,7 @@
         "company_name": "Bank of Montreal",
         "id": "a9d66eae-1508-468a-90ea-7988fdee3dae",
         "title": "Business and Process Analyst New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1796688022,
         "date_posted": 1796601600,
         "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032809-1",
@@ -360941,6 +360765,2727 @@
             "Chantilly, VA"
         ],
         "company_url": "https://simplify.jobs/c/Millennial-Software-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Vertex Education",
+        "id": "d2722e35-112c-4bc8-b5d1-992eb3c98563",
+        "title": "PIMS Specialist",
+        "active": true,
+        "date_updated": 1798298821,
+        "date_posted": 1797379200,
+        "url": "https://vertexeducation.wd1.myworkdayjobs.com/vertexcareers/job/Glenside-PA/PIMS-Specialist_R12770",
+        "locations": [
+            "Glenside, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Vertex-Education",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "imec",
+        "id": "a33367ae-452d-49ec-b8a8-959f436c03a9",
+        "title": "Test Engineer for Superconducting Electronics",
+        "active": true,
+        "date_updated": 1798298641,
+        "date_posted": 1798298521,
+        "url": "https://imec.csod.com/ux/ats/careersite/29/requisition/9934/application?c=imec",
+        "locations": [
+            "Kissimmee, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Imec",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teradyne",
+        "id": "9b2081d8-c1a7-4e77-ba2d-07e144090436",
+        "title": "Hardware Verification Engineer",
+        "active": true,
+        "date_updated": 1798298641,
+        "date_posted": 1798298512,
+        "url": "https://jobs.teradyne.com/Teradyne/job/Deer-Park-Hardware-Verification-Engineer-(Teradyne,-Deer-Park,-IL)-IL/1459961700/?ats=successfactors",
+        "locations": [
+            "Deer Park, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teradyne",
+        "id": "1486d04b-1e69-4a05-a759-0c58137504c5",
+        "title": "Factory Applications Engineer New Grad",
+        "active": true,
+        "date_updated": 1798298670,
+        "date_posted": 1798298537,
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1459187400/?ats=successfactors",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teradyne",
+        "id": "051ca827-dbb6-4bda-8a2f-5ea582f0baf0",
+        "title": "Hardware Verification Engineer New Grad",
+        "active": true,
+        "date_updated": 1798298668,
+        "date_posted": 1798298548,
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1440199500/?ats=successfactors",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teradyne",
+        "id": "a2dbc93c-5122-44eb-97e1-02221f7b4849",
+        "title": "Hardware Verification Engineer New Grad",
+        "active": true,
+        "date_updated": 1798298679,
+        "date_posted": 1798298557,
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA)-MA/1439675600/?ats=successfactors",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Teradyne",
+        "id": "24cd92c7-7fc7-4a69-a0c9-1a9c147cd9d1",
+        "title": "Automated Test Applications Engineer - Software Development, System Design & Integration",
+        "active": true,
+        "date_updated": 1798298641,
+        "date_posted": 1798298549,
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA)-MA/1437994700/?ats=successfactors",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teradyne",
+        "id": "1e126057-b64d-49a8-8f35-f046e158deaa",
+        "title": "Hardware Verification Engineer New Grad",
+        "active": true,
+        "date_updated": 1798298671,
+        "date_posted": 1798298523,
+        "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1441953400/?ats=successfactors",
+        "locations": [
+            "Agoura Hills, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Teradyne",
+        "id": "8473e2b9-85c1-4cfa-ad12-04a173985b73",
+        "title": "Automated Test Applications Engineer - Software Development, System Design & Integration",
+        "active": true,
+        "date_updated": 1798298641,
+        "date_posted": 1798298529,
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA))-MA/1433994500/?ats=successfactors",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Baltimore County",
+        "id": "862e8f9c-50cc-44d1-a0b3-fff55b9f9046",
+        "title": "Geographic Information System Specialist 1",
+        "active": true,
+        "date_updated": 1798298496,
+        "date_posted": 1796706000,
+        "url": "https://www.governmentjobs.com/careers/baltimorecounty/jobs/5572438-0",
+        "locations": [
+            "Towson, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Baltimore-County",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "State of South Carolina",
+        "id": "2bec36e3-f49c-40c5-94c3-a8f5faba5943",
+        "title": "IT Web Developer and Support Specialist",
+        "active": true,
+        "date_updated": 1798298367,
+        "date_posted": 1795410000,
+        "url": "https://www.governmentjobs.com/careers/sc/jobs/5558464-0",
+        "locations": [
+            "South Carolina"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-South-Carolina",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mitsubishi Electric Research Laboratories",
+        "id": "6a0fb102-a16f-43b2-84b7-521b01afcb14",
+        "title": "Postdoctoral Research Fellow - Quantum Technologies",
+        "active": true,
+        "date_updated": 1798298372,
+        "date_posted": 1798298264,
+        "url": "https://merl.clearcompany.com/careers/jobs/02e5b948-2d83-668a-abec-bac02b2a4b45/apply",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Red Cat Holdings",
+        "id": "a2e22a29-2636-435e-9d72-0b78b169d6a6",
+        "title": "Junior Autonomy and Applied AI Software Engineer",
+        "active": true,
+        "date_updated": 1798298338,
+        "date_posted": 1797379200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464",
+        "locations": [
+            "Fort Pierce, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Red-Cat-Holdings",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "GSMS",
+        "id": "8df81a87-3e1a-4f82-8020-9fdc6e62680e",
+        "title": "Pricing Analyst",
+        "active": true,
+        "date_updated": 1798297921,
+        "date_posted": 1798297769,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195f28e86970a5a&id=8a78879ea2397f4701a25c2d39b044ef",
+        "locations": [
+            "Camarillo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/GSMS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Rocketdyne",
+        "id": "aca026ba-80fe-42a0-b876-222b1de60bd1",
+        "title": "Associate Electrical Test Systems Engineer",
+        "active": true,
+        "date_updated": 1798297968,
+        "date_posted": 1798297885,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=66057892_1&requisitionId=66057892_1",
+        "locations": [
+            "Mason, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Rocketdyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "State of Louisiana",
+        "id": "8125600f-5405-4c08-9674-1a4c8757c6ed",
+        "title": "Education Research Analyst 1",
+        "active": true,
+        "date_updated": 1798297921,
+        "date_posted": 1797400800,
+        "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5578192-0",
+        "locations": [
+            "Baton Rouge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-Louisiana",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "3 Reasons Consulting",
+        "id": "5a05cc45-71ba-48be-97eb-860141b0fc18",
+        "title": "Data Analyst - Military Health",
+        "active": true,
+        "date_updated": 1798297921,
+        "date_posted": 1798297758,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67e50c172017e7373b0a509cd&id=8a78839ea2397fdc01a28b0eb5316c8b",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/3-Reasons-Consulting",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Rocketdyne",
+        "id": "35d1e5b0-cc11-49b2-abfb-114518da0a35",
+        "title": "Electrical Engineer",
+        "active": true,
+        "date_updated": 1798297961,
+        "date_posted": 1798297877,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=96807983_44&requisitionId=96807983_44",
+        "locations": [
+            "Mason, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Rocketdyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Rocketdyne",
+        "id": "0d16f813-2715-4b55-81a2-85314d5fb692",
+        "title": "Electrical Engineer",
+        "active": true,
+        "date_updated": 1798297963,
+        "date_posted": 1798297878,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=96807983_78&requisitionId=96807983_78",
+        "locations": [
+            "Mason, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Rocketdyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "NEP Group",
+        "id": "e5091725-9c06-4865-8c2e-dcd3f945b95a",
+        "title": "Broadcast Systems Technician",
+        "active": true,
+        "date_updated": 1798297897,
+        "date_posted": 1798297693,
+        "url": "https://nepgroup.clearcompany.com/careers/jobs/f3d36a75-8d89-384a-986c-4bb25c0214a8/apply",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/NEP-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Systems, LLC",
+        "id": "5cfd0deb-e277-4eb9-b0d0-4fa42d668923",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1798297741,
+        "date_posted": 1796774400,
+        "url": "https://chamberlain.wd1.myworkdayjobs.com/Systems_LLC/job/Germantown-WI/Electrical-Engineer-1_JR31825-1",
+        "locations": [
+            "Germantown, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Systems-LLC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "NEP Group",
+        "id": "bd65c199-77e4-4ac3-b095-4e1724309b3d",
+        "title": "Integration Technician",
+        "active": true,
+        "date_updated": 1798297896,
+        "date_posted": 1798297693,
+        "url": "https://nepgroup.clearcompany.com/careers/jobs/3066d65b-16ea-c263-8cfa-0f8062fb7e5d/apply",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/NEP-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "NEP Group",
+        "id": "73cf3c70-008d-427e-ab25-7a45216141d7",
+        "title": "Integration Technician",
+        "active": true,
+        "date_updated": 1798297895,
+        "date_posted": 1798297693,
+        "url": "https://nepgroup.clearcompany.com/careers/jobs/e6363588-f9a6-6eee-c9fa-432345e3b9c4/apply",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/NEP-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Identity Digital",
+        "id": "ebaabe2c-e6e3-42c7-9ac9-95445a48a7b4",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798297810,
+        "date_posted": 1798297506,
+        "url": "https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Identity-Digital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Identity Digital",
+        "id": "d6553aec-7196-4d07-b45b-9877ffaa0574",
+        "title": "Associate Product Manager",
+        "active": true,
+        "date_updated": 1798297830,
+        "date_posted": 1798297505,
+        "url": "https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply",
+        "locations": [
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Identity-Digital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Identity Digital",
+        "id": "34fc10fd-9c22-48fa-abc2-76a49f697f46",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798297807,
+        "date_posted": 1798297504,
+        "url": "https://identitydigital.clearcompany.com/careers/jobs/e2007734-a12a-ac58-b89e-f705b0b20f1b/apply",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Identity-Digital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Donald Danforth Plant Science Center",
+        "id": "5af562f0-6c01-44e2-8480-1f8bfb54acee",
+        "title": "Data Scientist 1 - Research Software Developer",
+        "active": true,
+        "date_updated": 1798297774,
+        "date_posted": 1797811200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/0386834d209cd1ea462a147f53a126ff/jobs/441996",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Donald-Danforth-Plant-Science-Center",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Greystar Worldwide",
+        "id": "8a9c7df7-0379-467e-b705-d23b22653960",
+        "title": "Associate Analytics Engineer",
+        "active": true,
+        "date_updated": 1798300441,
+        "date_posted": 1794441600,
+        "url": "https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Junior-Data-Engineer_R0200100",
+        "locations": [
+            "Dallas, TX",
+            "Chicago, IL",
+            "Charlotte, NC",
+            "Charleston, SC",
+            "Atlanta, GA",
+            "Michigan"
+        ],
+        "company_url": "https://simplify.jobs/c/Greystar",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "NEOGOV",
+        "id": "463591a3-0cde-455c-94b2-e5a5eef9b94a",
+        "title": "Product Manager - Recruiting & Commercial Strategy",
+        "active": true,
+        "date_updated": 1798300261,
+        "date_posted": 1796112000,
+        "url": "https://www.governmentjobs.com/careers/neogovpe/jobs/5565629-0",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/NEOGOV",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Haas Automation",
+        "id": "00156892-aca2-4f1e-979b-8b8e9f3769cf",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1798300097,
+        "date_posted": 1796860800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/d30aa53e68d47c00010ba94fef731f65/jobs/307242",
+        "locations": [
+            "Oxnard, CA",
+            "Henderson, NV"
+        ],
+        "company_url": "https://simplify.jobs/c/Haas-Automation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Beemac Logistics",
+        "id": "4348230e-1613-4329-a340-a216f77a953a",
+        "title": "Automation Developer",
+        "active": true,
+        "date_updated": 1798299931,
+        "date_posted": 1797465600,
+        "url": "https://beemaclogistics.clearcompany.com/careers/jobs/faf8b28a-d6e7-8b9f-7346-815a8356e5c2/apply",
+        "locations": [
+            "Beaver, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Beemac-Logistics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "United Wheels",
+        "id": "c0c2fb2a-a52d-4323-babf-3f032163acf5",
+        "title": "Junior Data Engineer",
+        "active": true,
+        "date_updated": 1798299721,
+        "date_posted": 1798299694,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981",
+        "locations": [
+            "Miamisburg, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/United-Wheels",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Metropolitan Council",
+        "id": "589e95d4-015c-42e6-9819-d5abb2a915fe",
+        "title": "Associate Data Engineer",
+        "active": true,
+        "date_updated": 1798299361,
+        "date_posted": 1797832800,
+        "url": "https://www.governmentjobs.com/careers/metrocouncil/jobs/5577248-0",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Metropolitan-Council",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MSC Mediterranean Shipping Company",
+        "id": "3472dbb3-5a80-44fd-b34b-64448f79b76c",
+        "title": "Export Trade Analyst",
+        "active": true,
+        "date_updated": 1798299361,
+        "date_posted": 1798299199,
+        "url": "https://msc.csod.com/ux/ats/careersite/4/requisition/4957/application?c=msc",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/MSC-Mediterranean-Shipping-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "fa208eab-84d8-48ac-aa93-76c0093cae44",
+        "title": "Server MB Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299207,
+        "date_posted": 1785888000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/484840",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "f41df1eb-112c-41ba-9b89-7c9d213bc7bc",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299210,
+        "date_posted": 1794787200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/623990",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "f39c00e8-642f-4299-b658-a821472620cf",
+        "title": "Technician Level 1 Server MB Repair",
+        "active": true,
+        "date_updated": 1798299207,
+        "date_posted": 1786320000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/490781",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "ecfd1149-6471-42f3-b620-aa2c74959414",
+        "title": "Server Repair Technician L2",
+        "active": true,
+        "date_updated": 1798299203,
+        "date_posted": 1793145600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/594978",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "d6b8af8f-16c4-43d0-83a4-51c01bf87138",
+        "title": "Server Repair Technician Level 1",
+        "active": true,
+        "date_updated": 1798299212,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/663953",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "cf31255e-b127-4120-aba0-2dc8013d22c5",
+        "title": "Server Repair Technician - Server Repair Department 3",
+        "active": true,
+        "date_updated": 1798299208,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/657621",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "c9e1d5c2-a8ac-4a0b-94df-31d17426a26e",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299211,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/664394",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "bb11985e-89c5-443e-bfc9-fd8de3167097",
+        "title": "Server Repair Technician 1 - Dept. VIII",
+        "active": true,
+        "date_updated": 1798299204,
+        "date_posted": 1793145600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/596662",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "ad1f3fa8-e6d4-4f36-a799-022ec0e9152d",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299210,
+        "date_posted": 1788912000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/533925",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "9d66abc1-349d-4647-a221-64e928a6c3f5",
+        "title": "Server Repair Technician Level 1",
+        "active": true,
+        "date_updated": 1798299204,
+        "date_posted": 1794268800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/613484",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "9bce3e1c-a3cc-4f47-b343-2d459b997386",
+        "title": "Server Repair Technician 3",
+        "active": true,
+        "date_updated": 1798299211,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/664727",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "940b1a33-ef0d-4ace-a350-5575ec7afda9",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299203,
+        "date_posted": 1794268800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/613682",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "8f650c81-a08b-4629-812e-06a0384b5a27",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299213,
+        "date_posted": 1796169600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/634887",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "8d1b9dd2-6726-42eb-9f00-4805df2a367a",
+        "title": "Server Repair Technician 1 - Department VII",
+        "active": true,
+        "date_updated": 1798299212,
+        "date_posted": 1797292800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/650328",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "78a8241e-0057-41b9-8fc8-a1b9cd898869",
+        "title": "Tech 1 - BGA",
+        "active": true,
+        "date_updated": 1798299204,
+        "date_posted": 1790035200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/539120",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "6f95de30-ad15-49b5-92b4-ff31b4cca75d",
+        "title": "Server Repair Technician 3 - Department",
+        "active": true,
+        "date_updated": 1798299212,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/661012",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "59b8a558-3379-47f9-af4b-a0ac916bf1e2",
+        "title": "Server MB Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299207,
+        "date_posted": 1785888000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/484952",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "58f48e29-bbfb-43fe-a469-11bc9790728c",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299211,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/666929",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "44eba92f-08ab-4ee6-af97-52a65610bda5",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299203,
+        "date_posted": 1795478400,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/629871",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "423763b7-e5f3-4feb-a1b1-974070ec1448",
+        "title": "Level 1 Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299214,
+        "date_posted": 1786060800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/488268",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "3fd1fe41-31d3-48a8-9999-0adaf1ab30e2",
+        "title": "Server Repair Technician Level 1",
+        "active": true,
+        "date_updated": 1798299213,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/668083",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "38ec179a-991c-4446-9a2b-a54974e1f06d",
+        "title": "Server Repair Technician Level 1",
+        "active": true,
+        "date_updated": 1798299212,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/658120",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "3843193f-ec3c-447f-9501-a9dc8a27cdf0",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299211,
+        "date_posted": 1792022400,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/570230",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "3760ef1a-fabf-407d-a030-a1bce3d0518c",
+        "title": "Tester",
+        "active": true,
+        "date_updated": 1798299203,
+        "date_posted": 1796774400,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/640648",
+        "locations": [
+            "Gainesville, TX",
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "263432c2-3f0d-4e1a-a9b7-54742370dd9e",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299203,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/670468",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "18e42b97-a140-42dd-835f-e6376d5a9f95",
+        "title": "Technician 1 Server MB Repair",
+        "active": true,
+        "date_updated": 1798299206,
+        "date_posted": 1786492800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/491272",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "0e7e5b53-82aa-497a-9b51-d10f73b34615",
+        "title": "Server Repair Technician Level 1",
+        "active": true,
+        "date_updated": 1798299215,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/657006",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "0a2e6a19-90f2-47f2-92d3-240f5cddccda",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299210,
+        "date_posted": 1794355200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/616774",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "0031c574-5a4c-43d3-8553-bf340768ad8e",
+        "title": "Tech 2 - Bga",
+        "active": true,
+        "date_updated": 1798299203,
+        "date_posted": 1790035200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/539134",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "fd508f9d-044a-454d-906c-4e3e90c4d3f8",
+        "title": "Server Repair Technician L1",
+        "active": true,
+        "date_updated": 1798299208,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/663507",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "fbdd460a-3421-48d4-bb67-7562b6c3f615",
+        "title": "Technology Server Repair Department 3",
+        "active": true,
+        "date_updated": 1798299206,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/664616",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "f0dbf497-ba53-4e42-b43c-a5c54e5fc7c0",
+        "title": "Server Repair Technician 3 - Department",
+        "active": true,
+        "date_updated": 1798299207,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/663282",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "ec6863e5-4f24-4178-9240-23c9ba5411f8",
+        "title": "Motherboard Tester",
+        "active": true,
+        "date_updated": 1798299202,
+        "date_posted": 1796774400,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/640615",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "cdf4e163-0df9-4f2a-ba1b-2fac875ca30b",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299209,
+        "date_posted": 1792627200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/585994",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "c8fafafa-33d4-4a1f-9c87-956dd842a638",
+        "title": "Server Repair Technician 1 3",
+        "active": true,
+        "date_updated": 1798299212,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/657495",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "c74461e5-d6da-483a-a9d7-a888f4cf9861",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299211,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/657432",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "c47ded1c-1685-43c5-b719-462a0d81a168",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299210,
+        "date_posted": 1787616000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/510909",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "c2c94259-3a58-42c0-badd-d3138547085e",
+        "title": "Technician 2 Server Motherboard Repair",
+        "active": true,
+        "date_updated": 1798299205,
+        "date_posted": 1790208000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/551651",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "b9dcd851-5780-4de3-b850-f18bcf1e49e0",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299206,
+        "date_posted": 1796083200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/634215",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "b5ae5792-490d-4dd5-aba9-ce2f637fe8a5",
+        "title": "Server Motherboard Repair Technician Level 1",
+        "active": true,
+        "date_updated": 1798299211,
+        "date_posted": 1785888000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/484888",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "b329fdd0-a351-4be1-ba93-f565ffb9d9f5",
+        "title": "Server Repair Technician 1 - Department 3",
+        "active": true,
+        "date_updated": 1798299212,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/657747",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "906f7757-5810-44b9-a1db-25e070b4f4dd",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299201,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/665140",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "8d94250c-2a24-4c00-b086-96fdffa97a23",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299209,
+        "date_posted": 1789344000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/537148",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "895251f9-0da8-4abb-bdaa-0247cd53c1b6",
+        "title": "Tester \u2013 Server Motherboard",
+        "active": true,
+        "date_updated": 1798299206,
+        "date_posted": 1794873600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/624253",
+        "locations": [
+            "Gainesville, TX",
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "77153fef-daf8-4ebb-8e2e-214b3ad30169",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299208,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/658183",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "74cc3cf9-26cc-4a34-896b-c50f313d85bc",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299207,
+        "date_posted": 1795564800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/631179",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "6bfd842e-1d87-4031-9e8f-1835456496f2",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299211,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/663063",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "6550667d-3d55-4cad-9eed-45b9be98d436",
+        "title": "Server Repair Technician L1",
+        "active": true,
+        "date_updated": 1798299204,
+        "date_posted": 1794355200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/616519",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "636041e4-bb39-4e64-a217-cb0fa5fd6bea",
+        "title": "Server Repair Technician 3",
+        "active": true,
+        "date_updated": 1798299206,
+        "date_posted": 1787270400,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/507818",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "595c986c-0462-4596-a80b-eba64f9e5302",
+        "title": "Server Repair Technician Level 1",
+        "active": true,
+        "date_updated": 1798299211,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/667518",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "59437206-7127-4925-856d-1561e3637632",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299211,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/664987",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "5038b589-0d3e-4c68-a57e-ea8b189f98d7",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299212,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/662841",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "176dd036-666f-4d27-a2a2-1382df03b5e4",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299213,
+        "date_posted": 1796860800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/641127",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "129e2a2b-22d5-4cb6-bea2-7e75a2b43382",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299209,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/657558",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "08ddc954-4b00-4a89-b87a-275acfa80a99",
+        "title": "Tech 1 Server Repair",
+        "active": true,
+        "date_updated": 1798299211,
+        "date_posted": 1797206400,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/646264",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "06397b16-1457-49b2-a739-8991f48a2d4d",
+        "title": "Server Repair Technician 3",
+        "active": true,
+        "date_updated": 1798299202,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/663618",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "f8c69ad6-8e7d-457d-869c-d51bae2cfdad",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299212,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/664064",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "f266f933-3d5f-4eba-acd2-e4089c31b1fd",
+        "title": "Server Repair Technician 1 3",
+        "active": true,
+        "date_updated": 1798299200,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/669815",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "ee8fffbe-2568-445c-ae72-250abbada6fa",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299212,
+        "date_posted": 1797292800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/650331",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "ed1e2487-07d3-455c-a2ec-59932238dcf0",
+        "title": "Technology Server Repair Technician 1 - Department 3",
+        "active": true,
+        "date_updated": 1798299200,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/676037",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "d6160f0f-7c15-4041-913f-dde0f2de266e",
+        "title": "Technician 1 - BGA",
+        "active": true,
+        "date_updated": 1798299207,
+        "date_posted": 1790035200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/539112",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "cab98f6d-0445-4f2b-94ee-3bd211266684",
+        "title": "Server Repair Technician Level 1",
+        "active": true,
+        "date_updated": 1798299205,
+        "date_posted": 1796860800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/641256",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "caa16895-bf65-49ab-852c-8450b10c751f",
+        "title": "Server Repair Technician 1 - Department 8",
+        "active": true,
+        "date_updated": 1798299211,
+        "date_posted": 1794268800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/613880",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "bf470cf9-f364-4038-a3dc-1b77607ac074",
+        "title": "Server Repair Technician 1 - Department VIII",
+        "active": true,
+        "date_updated": 1798299203,
+        "date_posted": 1794268800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/613286",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "bce24a75-1fea-42e4-bf13-fed84ef91180",
+        "title": "Server Repair Technician L1",
+        "active": true,
+        "date_updated": 1798299207,
+        "date_posted": 1796688000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/638648",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "b9761f73-0cf4-4c95-8d2f-74a0aa57c0e0",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299203,
+        "date_posted": 1794355200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/616723",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "b6dd011c-a492-47c0-abe4-174f867c86ea",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299208,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/664175",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "a8b3b13a-6ef9-44d3-bf48-2c7c5d3be173",
+        "title": "Server Repair Technician 1 Department 3",
+        "active": true,
+        "date_updated": 1798299211,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/664505",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "a400dfb8-66e9-4d72-be54-c17cfe81dcc1",
+        "title": "Tech 2 - BGA",
+        "active": true,
+        "date_updated": 1798299204,
+        "date_posted": 1790035200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/539127",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "95735014-888d-4bed-bc20-ccb095dc81c7",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299209,
+        "date_posted": 1796860800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/642127",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "8bebcb10-1b54-4d08-a9a0-e58cc1a6bd0b",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299213,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/662507",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "8b13a2c0-0048-4aac-baa2-c15a156a8b72",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299202,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/662170",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "82bab3b9-b9f6-4637-86a8-939f2dff3178",
+        "title": "Failure Analysis Engineer",
+        "active": true,
+        "date_updated": 1798299210,
+        "date_posted": 1789948800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/538651",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "7298ef7d-a416-4a4b-abd5-7ee5d0ebf2c6",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299205,
+        "date_posted": 1792627200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/585898",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "7129cdfc-5a29-486d-ac8d-4e9a9747641d",
+        "title": "Technician 3 Server Repair",
+        "active": true,
+        "date_updated": 1798299205,
+        "date_posted": 1787270400,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/507806",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "64263443-3b31-4d7a-a863-918fc9695c61",
+        "title": "Tester Server MB",
+        "active": true,
+        "date_updated": 1798299204,
+        "date_posted": 1796860800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/643913",
+        "locations": [
+            "Fort Worth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "5f108f02-5649-4272-afc3-bbcb223cb3a8",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299212,
+        "date_posted": 1797206400,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/646156",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "543947e3-cc2a-4c5e-9b82-cd72857de0f4",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299202,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/663729",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "4b9cc1f9-24a9-4c4a-8e3b-c191955dc15c",
+        "title": "Server Repair Technician - Department 3",
+        "active": true,
+        "date_updated": 1798299208,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/663393",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "383698bd-396a-4de1-9745-03659938128f",
+        "title": "Server Repair Technician 1 - Department 3",
+        "active": true,
+        "date_updated": 1798299200,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/665573",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "32061f49-9074-4b1a-bb26-112b2f09073c",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299209,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/662730",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "24ebab09-1875-4c70-9889-c9cb26e4bcb7",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299212,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/657369",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "1e7c8750-7d20-4ffb-933b-e4bb736b8833",
+        "title": "Server Repair Technician Level 1",
+        "active": true,
+        "date_updated": 1798299203,
+        "date_posted": 1792022400,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/569715",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "1a07e1d7-6e8c-4d14-a8f9-85b55fea0172",
+        "title": "Server Repair Technician 1",
+        "active": true,
+        "date_updated": 1798299203,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/657994",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "024852dd-5652-4399-95e0-b56c3e864e4b",
+        "title": "Technician Level 1 Server Repair Department 3",
+        "active": true,
+        "date_updated": 1798299209,
+        "date_posted": 1795910400,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/633432",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SMS InfoComm",
+        "id": "007e49c6-f5bb-4b2b-b37a-456107ab8fb2",
+        "title": "Server Repair Technician",
+        "active": true,
+        "date_updated": 1798299202,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/663841",
+        "locations": [
+            "Grapevine, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-InfoComm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Maverick Power",
+        "id": "461f2ed7-f3ab-43bd-bd78-bdbcd15fbc76",
+        "title": "Junior Software Developer - Research and Development",
+        "active": true,
+        "date_updated": 1798299026,
+        "date_posted": 1793750400,
+        "url": "https://maverickpwr.clearcompany.com/careers/jobs/3f3e4e71-0ad2-6320-60e6-8cef4d2c4a6d/apply",
+        "locations": [
+            "Plano, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Maverick-Power",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "9fc5a186-9473-47ea-b131-06a67046f733",
+        "title": "Digital Design Engineer - Ipsys, Digital Design Front-End",
+        "active": true,
+        "date_updated": 1798301910,
+        "date_posted": 1798301775,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173821033",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Fulgent Therapeutics",
+        "id": "3321ff58-32a8-4109-99e6-fd22bf1c7ad7",
+        "title": "Solutions/Software Analyst/Scientist/Engineer - Workflow",
+        "active": true,
+        "date_updated": 1798301881,
+        "date_posted": 1790121600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e86d60edaf14f62bd0b3f719f912c645/jobs/423885",
+        "locations": [
+            "El Monte, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Fulgent-Therapeutics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TetraMem",
+        "id": "87ebb9e4-267e-4b9c-a928-cfc331afa5ad",
+        "title": "Software Engineer 1 - Compiler & Runtime",
+        "active": true,
+        "date_updated": 1798301762,
+        "date_posted": 1798301659,
+        "url": "https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TetraMem",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "State of Wyoming",
+        "id": "84c5ba5a-bd80-4872-a043-7e9d8203a7ea",
+        "title": "HCBS Data Analyst",
+        "active": true,
+        "date_updated": 1798301746,
+        "date_posted": 1794294000,
+        "url": "https://www.governmentjobs.com/careers/wyoming/jobs/5545958-0",
+        "locations": [
+            "Cheyenne, WY"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-Wyoming",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "State of Wyoming",
+        "id": "59b0a7cf-1166-48d6-a223-89f5682379d8",
+        "title": "Records and Data Analyst",
+        "active": true,
+        "date_updated": 1798301750,
+        "date_posted": 1795503600,
+        "url": "https://www.governmentjobs.com/careers/wyoming/jobs/5559409-0",
+        "locations": [
+            "Cheyenne, WY"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-Wyoming",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wilson Daniels",
+        "id": "94b678d9-2028-4be3-8f24-483ab9545329",
+        "title": "BI Analyst",
+        "active": true,
+        "date_updated": 1798301701,
+        "date_posted": 1798301539,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68fe538780190088d7efd0b19&id=8a7885aca1f5f45201a232efe60734c0",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Wilson-Daniels",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "United Airlines",
+        "id": "b8618412-ff44-4704-879f-31df3bdeb61e",
+        "title": "Associate Analyst - Operations Performance & Analytics",
+        "active": true,
+        "date_updated": 1798301161,
+        "date_posted": 1797206400,
+        "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/United-Airlines",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Skysong Innovations",
+        "id": "51070415-df53-4c1a-b554-2ac4f948206b",
+        "title": "Student Marketing Analyst",
+        "active": true,
+        "date_updated": 1798301161,
+        "date_posted": 1797811200,
+        "url": "https://asuep.wd5.myworkdayjobs.com/skysonginnovations/job/Scottsdale-AZ/Student-Marketing-Analyst_R1615",
+        "locations": [
+            "Scottsdale, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Skysong-Innovations",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lumen Technologies",
+        "id": "f0c6d0cf-c580-4ef0-a4a4-3930cf685e1a",
+        "title": "Software Engineer 2",
+        "active": true,
+        "date_updated": 1798300990,
+        "date_posted": 1798300803,
+        "url": "https://lumen.eightfold.ai/careers/job/1133917584274",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lumen-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Houston Rockets",
+        "id": "3202d339-5750-4f17-849b-9f9bca3bcd8c",
+        "title": "Analyst",
+        "active": true,
+        "date_updated": 1798300981,
+        "date_posted": 1798300851,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c689b7fbd50189ffa65b61208d&id=8a78839ea1ccddec01a1d5c2726b1dad",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Houston-Rockets",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wayne State University",
+        "id": "375f49e6-c19e-40b8-903c-5b386c967675",
+        "title": "Research Assistant - Dept. Ophthalmology, Visual and Anatomical Sciences",
+        "active": true,
+        "date_updated": 1798300998,
+        "date_posted": 1798300808,
+        "url": "https://waynetalent.csod.com/ux/ats/careersite/2/requisition/3621/application?c=waynetalent",
+        "locations": [
+            "Detroit, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Wayne-State-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lumen Technologies",
+        "id": "239f47b2-00ac-41d1-b7a7-e7c8f9b28daf",
+        "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
+        "active": true,
+        "date_updated": 1798300993,
+        "date_posted": 1798300803,
+        "url": "https://lumen.eightfold.ai/careers/job/1133917583857",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lumen-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Booyah",
+        "id": "07a6dadf-9fcd-4962-9091-51e272747dc6",
+        "title": "Junior Data Analyst",
+        "active": true,
+        "date_updated": 1798300801,
+        "date_posted": 1796860800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/fd6a67236d41488f8977cbded09126d2/jobs/149836",
+        "locations": [
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Booyah",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Fulton County, Georgia",
+        "id": "9e256c90-be07-421b-aa50-49e981a34337",
+        "title": "Geospatial Systems Analyst 1",
+        "active": true,
+        "date_updated": 1798313075,
+        "date_posted": 1797829200,
+        "url": "https://www.governmentjobs.com/careers/fulton/jobs/5587689-0",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Fulton-County-Georgia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "W\u00fcrth Industry USA",
+        "id": "ada0b833-7590-4dab-8d07-1e1c567d68a4",
+        "title": "Article Control Specialist",
+        "active": true,
+        "date_updated": 1798312501,
+        "date_posted": 1798312347,
+        "url": "https://recruiting.ultipro.com/wur1001wgna/JobBoard/34e6b3d9-3d90-4d17-8e3f-b817be812748/OpportunityDetail?opportunityId=0c4a6f37-2750-48d9-b86b-55cf43d955de",
+        "locations": [
+            "Bondurant, IA",
+            "Greenwood, IN",
+            "Sanford, FL",
+            "Brooklyn Park, MN",
+            "Roanoke, VA",
+            "Gainesville, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Wurth-Industry-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Navitas Semiconductor",
+        "id": "30b62bb4-6edd-4fa9-8f89-903843031442",
+        "title": "Power Management IC Designer",
+        "active": true,
+        "date_updated": 1798314841,
+        "date_posted": 1794268800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/3c27575bd9ba1c74b2dffccac98e3f6d/jobs/367539",
+        "locations": [
+            "Torrance, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Navitas-Semiconductor",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "People, Technology and Processes",
+        "id": "e6c2365c-4774-4f7d-acce-78707f23bcae",
+        "title": "Web Developer / Graphics Design Specialist",
+        "active": true,
+        "date_updated": 1798314301,
+        "date_posted": 1790208000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291103",
+        "locations": [
+            "New Mexico",
+            "Fort Cavazos, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/People-Technology-And-Processes",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "People, Technology and Processes",
+        "id": "b022b520-bfd3-423b-b5e9-2ac7f4be4067",
+        "title": "Web Developer / Graphics Design Specialist",
+        "active": true,
+        "date_updated": 1798314301,
+        "date_posted": 1790208000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291223",
+        "locations": [
+            "Aberdeen Proving Ground, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/People-Technology-And-Processes",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "People, Technology and Processes",
+        "id": "1f098c56-7434-4296-ba16-b8c768271188",
+        "title": "GIS Analyst",
+        "active": true,
+        "date_updated": 1798314301,
+        "date_posted": 1790208000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291113",
+        "locations": [
+            "White Sands Missile Range, NM"
+        ],
+        "company_url": "https://simplify.jobs/c/People-Technology-And-Processes",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Marketlab",
+        "id": "92c1516d-a643-452b-8c15-95bd06aa6250",
+        "title": "Product Management Specialist - New Product Development",
+        "active": true,
+        "date_updated": 1798313761,
+        "date_posted": 1798313729,
+        "url": "https://recruiting.ultipro.com/WIN1014WINDQ/JobBoard/712ad02c-e865-4454-b2bd-4169a9068265/OpportunityDetail?opportunityId=27aff6e8-cf66-45f2-989a-00f90f210f97",
+        "locations": [
+            "Caledonia, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Marketlab",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Matador Resources",
+        "id": "40898c96-4d33-4996-9b32-8a14a5e6c14c",
+        "title": "GIS Technician",
+        "active": true,
+        "date_updated": 1798313761,
+        "date_posted": 1794268800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/345479c1b33987c13e5badc16ed76d20/jobs/361358",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Matador-Resources",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Isuzu North America Corporation",
+        "id": "c64223fa-b4dd-471a-822a-6dd2cccd085e",
+        "title": "Automotive Diagnostic Software Engineer",
+        "active": true,
+        "date_updated": 1798315743,
+        "date_posted": 1785369600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f0c262ee53966c5db93987b5993685e6/jobs/280236",
+        "locations": [
+            "Anaheim, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Isuzu-North-America-Corporation",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
