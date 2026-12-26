@@ -1,47 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "33731c9a-e5b5-4c55-95d4-4ad19df00d9f",
-        "title": "Nondestructive Test - NDT Technician - Ultrasonic and Radiographic",
-        "active": false,
-        "date_updated": 1777511341,
-        "date_posted": 1777511232,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Mesa-AZ/Nondestructive-Test--NDT--Technician---UT---RT_JR2026508324-1",
-        "locations": [
-            "Mesa, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Certificate"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Parspec",
-        "id": "a6cf4866-2dd7-41f0-a4c7-cf1d16b60f62",
-        "title": "Machine Learning Engineer - 1",
-        "active": false,
-        "date_updated": 1777511521,
-        "date_posted": 1777511355,
-        "url": "https://jobs.ashbyhq.com/parspec/526bdff4-893e-4d57-a139-95072ba51f90/application",
-        "locations": [
-            "San Mateo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Parspec",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Latitude AI",
         "id": "787e7343-1107-449a-b4ac-3b85663bb796",
@@ -99961,26 +99920,6 @@
             "Stamford, CT"
         ],
         "company_url": "https://simplify.jobs/c/Focus-Financial-Partners",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "xAI",
-        "id": "37cc4245-ab9f-492c-a88a-631e0daf55d2",
-        "title": "Software Engineer - Data",
-        "active": false,
-        "date_updated": 1783982164,
-        "date_posted": 1777511146,
-        "url": "https://job-boards.greenhouse.io/xai/jobs/5124616007",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/XAI",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -324741,7 +324680,7 @@
         "company_name": "Capgemini",
         "id": "6ba204c0-ceb7-4580-9d79-b61a4fcdf294",
         "title": "AI Associate",
-        "active": true,
+        "active": false,
         "date_updated": 1795620251,
         "date_posted": 1795620093,
         "url": "https://careers.capgemini.com/job/London-AI-Associate/1460648933/?ats=successfactors",
@@ -324759,7 +324698,7 @@
         "company_name": "Capgemini",
         "id": "44325c51-6951-4d2c-99a0-dce267a3de41",
         "title": "AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1795620251,
         "date_posted": 1795620087,
         "url": "https://careers.capgemini.com/job/London-AI-Engineer/1460584633/?ats=successfactors",
@@ -358949,5 +358888,83 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Britebound",
+        "id": "9210cf1f-6213-4b01-abb0-cb8369ea8af3",
+        "title": "Junior Software Engineer",
+        "active": true,
+        "date_updated": 1798241042,
+        "date_posted": 1798240948,
+        "url": "https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Britebound",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Klein Tools",
+        "id": "0e861db8-6b4c-4345-aa6f-386b660499bc",
+        "title": "Leadership Program - Product Management",
+        "active": true,
+        "date_updated": 1798240699,
+        "date_posted": 1788501600,
+        "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13397",
+        "locations": [
+            "Mansfield, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Klein-Tools",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Career Certified",
+        "id": "d00a25b0-5322-4d59-bb8e-025e2645e61f",
+        "title": "Business Intelligence Analyst - Real Estate",
+        "active": true,
+        "date_updated": 1798241941,
+        "date_posted": 1790316000,
+        "url": "https://jobs.dayforcehcm.com/en-US/ccertified/CANDIDATEPORTAL/jobs/1210",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Career-Certified",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Leader Bank",
+        "id": "8beaef2a-df88-4b26-93d9-43c4b47f627d",
+        "title": "AI & Automation Engineer",
+        "active": true,
+        "date_updated": 1798251123,
+        "date_posted": 1797465600,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/2d0660f048d1577553c84da2e7e542e0/jobs/236917",
+        "locations": [
+            "Arlington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Leader-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
