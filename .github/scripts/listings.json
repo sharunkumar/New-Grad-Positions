@@ -1,198 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "de59bb61-5c92-4d57-ab6e-70681f137572",
-        "title": "Test & Evaluation Engineer",
-        "active": false,
-        "date_updated": 1777615763,
-        "date_posted": 1777615644,
-        "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Test---Evaluation-Engineer--Associate-or-Experienced-_JR2026505691",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "The Boeing Company",
-        "id": "1c569cbf-e9bf-4514-aa8b-d32fcfd3b4aa",
-        "title": "Test & Evaluation Engineer",
-        "active": false,
-        "date_updated": 1777615763,
-        "date_posted": 1777615648,
-        "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Test---Evaluation-Engineer--Associate-or-Experienced-_JR2026505691-1",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Boeing",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Microchip Technology",
-        "id": "2bed3329-194e-42eb-a12b-f21de9248198",
-        "title": "Engineer 1-Packaging",
-        "active": false,
-        "date_updated": 1777616015,
-        "date_posted": 1777615584,
-        "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Engineer-I--Packaging_R1879-26",
-        "locations": [
-            "Chandler, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/Microchip-Technology",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Expedia Group",
-        "id": "36203047-d486-4a93-98b0-89068df2d3e2",
-        "title": "Data Scientist 1 - Analytics",
-        "active": false,
-        "date_updated": 1777626788,
-        "date_posted": 1777626650,
-        "url": "https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Data-Scientist-I--Analytics_R-105457",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Expedia-Group",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "date_updated": 1779101419,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://job-boards.greenhouse.io/speechify/jobs/5981069004",
-        "company_name": "Speechify",
-        "title": "Software Engineer, iOS Core Product",
-        "locations": [
-            "College Park, MD"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "c109d478-186a-4027-93fe-6fc8d1e7c5fb",
-        "date_posted": 1777635482,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1780659485,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://job-boards.greenhouse.io/speechify/jobs/5981193004",
-        "company_name": "Speechify",
-        "title": "Software Engineer, iOS Core Product",
-        "locations": [
-            "College Park, MD"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "4f368409-d414-41d3-9ebc-1508359dce7b",
-        "date_posted": 1777635608,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1780659485,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://job-boards.greenhouse.io/speechify/jobs/5981223004",
-        "company_name": "Speechify",
-        "title": "Software Engineer, iOS Core Product",
-        "locations": [
-            "College Park, MD"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "99193ca8-e088-4764-8b1b-c519dfecaa18",
-        "date_posted": 1777636152,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777968480,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://alliedsolutions.wd501.myworkdayjobs.com/en-US/allied_external/job/Carmel-IN/Junior-Software-Engineer--On-Site--IN-_R-010763",
-        "company_name": "Allied Solutions",
-        "title": "Junior Software Engineer",
-        "locations": [
-            "Carmel, IN"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "afc19666-f28b-42b2-b162-4bf5830cf1bc",
-        "date_posted": 1777636540,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777636575,
-        "sponsorship": "Other",
-        "active": true,
-        "degrees": [
-            "Master's"
-        ],
-        "url": "https://job-boards.greenhouse.io/figma/jobs/5976930004?gh_jid=5976930004",
-        "company_name": "Figma",
-        "title": "Data Scientist, Core Data",
-        "locations": [
-            "New York, NY",
-            "San Francisco, CA"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "c924c806-5fa8-4f1d-9765-da6d89a05dc7",
-        "date_posted": 1777636575,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1780659485,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Master's"
-        ],
-        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Deep-Learning-Architect--LLM-Inference---New-College-Grad-2026_JR2016950",
-        "company_name": "NVIDIA",
-        "title": "Deep Learning Architect, LLM Inference",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "7f5f8bbd-6624-45f7-96a3-391a373138c8",
-        "date_posted": 1777636661,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Vinik Sports Group",
         "id": "83d6e787-f115-4dba-b150-f54d9111ab2f",
@@ -24959,28 +24767,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Metron",
-        "id": "01b1fe38-d404-4392-86f9-606d3d33cb4a",
-        "title": "Signal and Information Processing Research Scientist",
-        "active": false,
-        "date_updated": 1779829562,
-        "date_posted": 1777615676,
-        "url": "https://job-boards.greenhouse.io/metron/jobs/5125956007",
-        "locations": [
-            "Reston, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/22c7fd64-5419-4c19-8f0b-c4e2b6620614",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
         ]
     },
     {
@@ -281666,7 +281452,7 @@
         "company_name": "Jampack AI",
         "id": "431420ae-6573-4299-8147-1fd42ede8b56",
         "title": "Founding Product Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1792760944,
         "date_posted": 1789568367,
         "url": "https://jobs.ashbyhq.com/jampack-ai/8668f920-0640-42b9-8bb4-d322c14e97a9/application?embed=true",
@@ -318616,7 +318402,7 @@
         "company_name": "Plante Moran",
         "id": "c21bd349-b504-43f2-9a51-97475ad313a4",
         "title": "Financial Data and Analytics Consultant",
-        "active": true,
+        "active": false,
         "date_updated": 1795177263,
         "date_posted": 1794528000,
         "url": "https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/Financial-Data-and-Analytics-Consultant_JR-03521",
@@ -348207,7 +347993,7 @@
         "company_name": "Sherwin-Williams",
         "id": "76fa624a-2b6a-498f-97a9-93961a5be77a",
         "title": "Associate Full Stack Application Developer - Industrial Automation",
-        "active": true,
+        "active": false,
         "date_updated": 1797527888,
         "date_posted": 1797527802,
         "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559",
@@ -351040,7 +350826,7 @@
         "company_name": "Eversource Energy",
         "id": "900a098e-2016-4938-984d-6caff310beab",
         "title": "Associate Analyst - Project Controls, Risk Management",
-        "active": true,
+        "active": false,
         "date_updated": 1797868261,
         "date_posted": 1797811200,
         "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010",
@@ -362711,6 +362497,159 @@
             "Ann Arbor, MI"
         ],
         "company_url": "https://simplify.jobs/c/Dominos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "1b762872-ce53-47b9-a032-b549472eabfa",
+        "title": "Data Analyst 1",
+        "active": true,
+        "date_updated": 1798363488,
+        "date_posted": 1798280213,
+        "url": "https://jobs.engie.com/job/IOWA-CITY-Data-Analyst-I-IA-52240/1381144755/?ats=successfactors",
+        "locations": [
+            "Iowa City, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bask Health",
+        "id": "50de9d82-3adc-4b62-a776-8edf256d186d",
+        "title": "Junior Backend Engineer - Platform",
+        "active": true,
+        "date_updated": 1798365961,
+        "date_posted": 1794438468,
+        "url": "https://apply.workable.com/bask-health-1/j/1A2C5E6D86/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bask-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bask Health",
+        "id": "96e4f19b-57ef-4034-bd52-1a226f2996bd",
+        "title": "Junior Backend Engineer",
+        "active": true,
+        "date_updated": 1798369022,
+        "date_posted": 1794438468,
+        "url": "https://apply.workable.com/bask-health-1/j/007CBE9F1D/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bask-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "FedWriters",
+        "id": "06ab8185-decc-4de6-bcec-c5ff55188aae",
+        "title": "Data Engineer",
+        "active": true,
+        "date_updated": 1798369923,
+        "date_posted": 1798125284,
+        "url": "https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/FedWriters",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bask Health",
+        "id": "ab0ff825-4776-4c80-804f-5dc624143d56",
+        "title": "Junior Full Stack Engineer - Merchant Tools",
+        "active": true,
+        "date_updated": 1798369923,
+        "date_posted": 1794438467,
+        "url": "https://apply.workable.com/bask-health-1/j/A48E0F40EA/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bask-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "LG Energy Solution",
+        "id": "db113000-3723-471f-b155-58369f70308f",
+        "title": "Engineer 1 - ESS Development",
+        "active": true,
+        "date_updated": 1798372293,
+        "date_posted": 1798372178,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cdd81bde-c04d-4821-8470-4bfe169d4493&jobId=9201818811749_1&requisitionId=9201818811749_1",
+        "locations": [
+            "Phoenix, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/LG-Energy-Solution",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Bask Health",
+        "id": "d20e60f0-621e-42c4-8e0c-5668d3439eef",
+        "title": "Junior Product Manager - Patient Experience",
+        "active": true,
+        "date_updated": 1798371181,
+        "date_posted": 1794362779,
+        "url": "https://apply.workable.com/bask-health-1/j/B2F5B4A286/apply",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bask-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lockheed Martin",
+        "id": "fc11b1ba-e30d-40df-98fc-5e93802147b0",
+        "title": "Software Engineer Early Career - Space",
+        "active": true,
+        "date_updated": 1798374148,
+        "date_posted": 1798373977,
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477505006",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lockheed-Martin",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
