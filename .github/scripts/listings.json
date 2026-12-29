@@ -95258,7 +95258,7 @@
         "company_name": "Akuna Capital University",
         "id": "0ddd865a-c11f-4160-8014-9d9cb6889252",
         "title": "Junior Quantitative Researcher",
-        "active": false,
+        "active": true,
         "date_updated": 1783981441,
         "date_posted": 1783980595,
         "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541",
@@ -216932,7 +216932,7 @@
         "company_name": "Accenture",
         "id": "2448117a-1dcc-4ed7-8746-9d828b68bdf7",
         "title": "Associate Software Engineer - Pega",
-        "active": true,
+        "active": false,
         "date_updated": 1788491497,
         "date_posted": 1788484604,
         "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4711147006",
@@ -274356,7 +274356,7 @@
         "company_name": "NVIDIA",
         "id": "5f2478e7-cb53-4cf3-821d-9acf12aa4f9a",
         "title": "Power Architect",
-        "active": true,
+        "active": false,
         "date_updated": 1792545148,
         "date_posted": 1792454400,
         "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Power-Architect---New-College-Grad-2027_JR2027718",
@@ -284753,7 +284753,7 @@
         "company_name": "Fortinet",
         "id": "9775f7b2-989f-4829-8ba4-4039b4334a4c",
         "title": "AI Automation Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1793091674,
         "date_posted": 1792805650,
         "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24771",
@@ -311514,7 +311514,7 @@
         "company_name": "Super Micro Computer",
         "id": "93219a1e-b155-44dd-b405-06d535ebab99",
         "title": "Engineering Technician",
-        "active": true,
+        "active": false,
         "date_updated": 1794653641,
         "date_posted": 1790039294,
         "url": "https://jobs.supermicro.com/job/San-Jose-Engineering-Technician-Cali/1432310700/?ats=successfactors",
@@ -311861,7 +311861,7 @@
         "company_name": "Liberty Global",
         "id": "87cb6cd5-16c9-4506-9220-46fabfd14884",
         "title": "Technology Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1794727088,
         "date_posted": 1790812800,
         "url": "https://libertyglobal.wd3.myworkdayjobs.com/Liberty_Global_Careers/job/Leeds/Technology-Graduate_REQ_00038717-2",
@@ -311921,7 +311921,7 @@
         "company_name": "Liberty Blume",
         "id": "2f1fbfff-cf0b-467f-b51c-776ec922737c",
         "title": "Technology Graduate",
-        "active": true,
+        "active": false,
         "date_updated": 1794726364,
         "date_posted": 1790812800,
         "url": "https://libertyglobal.wd3.myworkdayjobs.com/Liberty_Global_Blume/job/Leeds/Technology-Graduate_REQ_00038717",
@@ -318422,7 +318422,7 @@
         "company_name": "TransCore",
         "id": "7752d5d7-f2e3-41e1-97f6-3db5eabe12c1",
         "title": "Associate Product Manager",
-        "active": true,
+        "active": false,
         "date_updated": 1795219221,
         "date_posted": 1795219109,
         "url": "https://recruiting2.ultipro.com/TRA1034TNSC/JobBoard/0885e26f-46c3-45cc-8f3a-b849c09d3bdd/OpportunityDetail?opportunityId=55e32159-4c95-48ea-bb03-01dbca8391c3",
@@ -324528,7 +324528,7 @@
         "company_name": "TSC",
         "id": "de538fe7-720d-4c6d-81cf-4af9461b6179",
         "title": "Computer/Electrical Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1795830702,
         "date_posted": 1794960000,
         "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Bloomington-IN/Computer-Electrical-Engineer-I_JR2956-1",
@@ -334552,7 +334552,7 @@
         "company_name": "Bloom Ads",
         "id": "f77a1d59-a0ef-4f2c-b544-e506d7857ef7",
         "title": "Data Analytics Coordinator",
-        "active": true,
+        "active": false,
         "date_updated": 1796696821,
         "date_posted": 1796696727,
         "url": "https://bloomadsglobalmedia.bamboohr.com/careers/142/",
@@ -335349,7 +335349,7 @@
         "company_name": "Canal Barge",
         "id": "d957a857-79b7-40df-9e36-1c9953383b07",
         "title": "Financial Management Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1796771701,
         "date_posted": 1796688000,
         "url": "https://canalbarge.wd5.myworkdayjobs.com/cbc/job/New-Orleans-LA/Financial-Managment-Analyst_R835",
@@ -340028,7 +340028,7 @@
         "company_name": "Atoms",
         "id": "786b1cb4-bf68-46c3-b332-a0f85caef5ef",
         "title": "AI Researcher New Grad",
-        "active": true,
+        "active": false,
         "date_updated": 1797032893,
         "date_posted": 1797026956,
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8980548002",
@@ -341519,7 +341519,7 @@
         "company_name": "Qnity",
         "id": "8130b2f7-b103-4c23-a883-a1b7756a898b",
         "title": "AI Productivity and Engineering Specialist",
-        "active": true,
+        "active": false,
         "date_updated": 1797290651,
         "date_posted": 1797206400,
         "url": "https://qnity.wd503.myworkdayjobs.com/Jobs/job/Wimington-Delaware/AI-Productivity-and-Engineering-Specialist_254363W-1",
@@ -346096,7 +346096,7 @@
         "company_name": "Cyngyn",
         "id": "db4b8fb7-217a-4f0e-99f9-bbad029d2ecf",
         "title": "Software Engineer - Multiple Teams",
-        "active": true,
+        "active": false,
         "date_updated": 1797506745,
         "date_posted": 1797506576,
         "url": "https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a",
@@ -348415,7 +348415,7 @@
         "company_name": "Axios",
         "id": "50163875-710f-4175-b51e-5913f6b1a425",
         "title": "Revenue Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1797635367,
         "date_posted": 1797628254,
         "url": "https://job-boards.greenhouse.io/axios/jobs/8502237",
@@ -350468,7 +350468,7 @@
         "company_name": "UBS",
         "id": "87ac220d-4bfd-4c5e-8cc9-6987aa2bb630",
         "title": "GM Distribution - Quantitative Analyst/Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797937749,
         "date_posted": 1797937655,
         "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=352648",
@@ -351263,7 +351263,7 @@
         "company_name": "Sophos",
         "id": "b2d16db5-2dd9-4d5d-a8fb-b486277fd6ff",
         "title": "Graduate Software Developer - IT Services",
-        "active": true,
+        "active": false,
         "date_updated": 1798020732,
         "date_posted": 1797984000,
         "url": "https://jobs.ashbyhq.com/sophos/9cda058b-8b04-4214-b2f8-a38794985b64/application?embed=true",
@@ -351875,7 +351875,7 @@
         "company_name": "Manulife Financial",
         "id": "4fd84954-9a28-41ba-a7cc-0a220bcde5a2",
         "title": "Associate Data Scientist",
-        "active": true,
+        "active": false,
         "date_updated": 1798054562,
         "date_posted": 1797984000,
         "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Associate-Data-Scientist_JR26120149",
@@ -353334,7 +353334,7 @@
         "company_name": "Ipsos",
         "id": "c595e701-87d4-4315-a87c-20c02a7ab7f8",
         "title": "Research Analyst",
-        "active": true,
+        "active": false,
         "date_updated": 1798213861,
         "date_posted": 1798213811,
         "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10325",
@@ -356893,7 +356893,7 @@
         "company_name": "Stock Yards Bank & Trust",
         "id": "0b5ce110-fbaa-4fab-a908-08fe8f960801",
         "title": "Enterprise Automation Engineer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1798283747,
         "date_posted": 1796101200,
         "url": "https://jobs.dayforcehcm.com/en-US/sybt/CANDIDATEPORTAL/jobs/2393",
@@ -357173,7 +357173,7 @@
         "company_name": "CNA",
         "id": "c6528fdf-5056-4766-96ea-3dc897f92359",
         "title": "Research Specialist - Geospatial/Stats",
-        "active": true,
+        "active": false,
         "date_updated": 1798283161,
         "date_posted": 1787889600,
         "url": "https://jobs.dayforcehcm.com/en-US/cna/CANDIDATEPORTAL/jobs/7134",
@@ -359833,7 +359833,7 @@
         "company_name": "SMS InfoComm",
         "id": "7298ef7d-a416-4a4b-abd5-7ee5d0ebf2c6",
         "title": "Server Repair Technician 1",
-        "active": true,
+        "active": false,
         "date_updated": 1798299205,
         "date_posted": 1792627200,
         "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7f2064ba41bd14fa8654220f0a9da65b/jobs/585898",
@@ -360348,7 +360348,7 @@
         "company_name": "Fulton County, Georgia",
         "id": "9e256c90-be07-421b-aa50-49e981a34337",
         "title": "Geospatial Systems Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1798313075,
         "date_posted": 1797829200,
         "url": "https://www.governmentjobs.com/careers/fulton/jobs/5587689-0",
@@ -361350,7 +361350,7 @@
         "company_name": "Phoenix Group",
         "id": "259f4e40-69b6-492e-a593-1ce66fab06c1",
         "title": "Junior HR AI Solutions Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1798424461,
         "date_posted": 1798424456,
         "url": "https://fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21580",
@@ -362339,7 +362339,7 @@
         "company_name": "Oak Ridge National Laboratory",
         "id": "16d8f691-0638-4e09-9755-23f4a67f168d",
         "title": "R&D Associate - Robotics and Navigation",
-        "active": true,
+        "active": false,
         "date_updated": 1798488541,
         "date_posted": 1798488366,
         "url": "https://jobs.ornl.gov/job/Oak-Ridge-R&D-Associate-Robotics-and-Navigation-TN-37830/1448572100/?ats=successfactors",
@@ -362510,6 +362510,1418 @@
             "Des Moines, IA"
         ],
         "company_url": "https://simplify.jobs/c/Wellmark",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Treatspace",
+        "id": "4e81e707-3e88-46a8-8e12-2e6d8d599a4b",
+        "title": "Associate Full-Stack Product Engineer",
+        "active": true,
+        "date_updated": 1798508881,
+        "date_posted": 1798508777,
+        "url": "https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Treatspace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infosys",
+        "id": "c8aae4f8-3d2e-4eba-b89f-45368fe80ce7",
+        "title": "Java Developer",
+        "active": true,
+        "date_updated": 1798508701,
+        "date_posted": 1798508690,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255597",
+        "locations": [
+            "Hartford, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/Infosys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infosys",
+        "id": "99edb73f-92dc-4fdc-9d08-aa1c03d4a50b",
+        "title": "Generative AI Engineer",
+        "active": true,
+        "date_updated": 1798508959,
+        "date_posted": 1798508693,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350",
+        "locations": [
+            "Houston, TX",
+            "Dallas, TX",
+            "Raleigh, NC",
+            "Charlotte, NC",
+            "Richardson, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Infosys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infosys",
+        "id": "34c93a57-9858-4c5e-ac32-65ec912e34d9",
+        "title": "Java Fullstack Developer",
+        "active": true,
+        "date_updated": 1798508701,
+        "date_posted": 1798508692,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255403",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Infosys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infosys",
+        "id": "1467b1fe-b08c-4ddf-bd41-0cea24a79d21",
+        "title": "Enterprise AI/Business Analyst - Data & Analytics-Business Consulting",
+        "active": true,
+        "date_updated": 1798508701,
+        "date_posted": 1798508695,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2253134",
+        "locations": [
+            "Houston, TX",
+            "Dallas, TX",
+            "Charlotte, NC",
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Infosys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infosys",
+        "id": "5ef2eec8-c02c-44b6-8ac7-189b606423ac",
+        "title": "Java Developer",
+        "active": true,
+        "date_updated": 1798508701,
+        "date_posted": 1798508691,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255401",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Infosys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infosys",
+        "id": "1de8e993-4a14-4feb-985d-0f09287835fd",
+        "title": "Technology Consultant 1 - Multiple Teams",
+        "active": true,
+        "date_updated": 1798508961,
+        "date_posted": 1798508697,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2254963",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Infosys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infosys",
+        "id": "219d2f08-1b22-48b7-a023-cd3508adfcd4",
+        "title": "Healthcare Tech Consultant",
+        "active": true,
+        "date_updated": 1798508701,
+        "date_posted": 1798508689,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255574",
+        "locations": [
+            "Tempe, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Infosys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "f051ad3e-46c7-4b9e-b075-ce9b3bb464c9",
+        "title": "Systems Engineer 1",
+        "active": true,
+        "date_updated": 1798508904,
+        "date_posted": 1798508656,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304823",
+        "locations": [
+            "Nashua, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BAE Systems",
+        "id": "d4f2b203-788e-4ddf-981d-6a3efc4231aa",
+        "title": "Engineering Leadership Development Program 1",
+        "active": true,
+        "date_updated": 1798508892,
+        "date_posted": 1798508648,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306934",
+        "locations": [
+            "Austin, TX",
+            "Dallas, TX",
+            "New Hampshire",
+            "Manassas, VA",
+            "Wayne, NJ",
+            "Massachusetts",
+            "Huntsville, AL",
+            "Greenlawn, NY",
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "eeacb564-4bb9-42f3-b924-3bc1ca723ed5",
+        "title": "Software Engineer 2",
+        "active": true,
+        "date_updated": 1798508894,
+        "date_posted": 1798508651,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306693",
+        "locations": [
+            "Manchester, NH",
+            "Nashua, NH",
+            "Hudson, NH",
+            "Merrimack, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BAE Systems",
+        "id": "c9fb4248-d0e4-4914-837e-6bd344c83370",
+        "title": "Engineer 2 \u2013 Systems",
+        "active": true,
+        "date_updated": 1798508902,
+        "date_posted": 1798508655,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305685",
+        "locations": [
+            "Merrimack, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "a9e7a976-29f9-4a1a-910b-9cb941bcced5",
+        "title": "Hardware Engineer 1",
+        "active": true,
+        "date_updated": 1798508908,
+        "date_posted": 1798508658,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304563",
+        "locations": [
+            "Manchester, NH",
+            "Nashua, NH",
+            "Hudson, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "91458814-fa46-4935-a016-3cc3466b9c7d",
+        "title": "Engineer 2 \u2013 Test",
+        "active": true,
+        "date_updated": 1798508904,
+        "date_posted": 1798508656,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305201",
+        "locations": [
+            "Fort Wayne, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "c4bad2da-c543-4a51-b15f-0e60f6879a23",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1798508905,
+        "date_posted": 1798508654,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305853",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "8ca02b26-e787-4ff3-8196-c6866c844fc2",
+        "title": "Power Supply Test Engineer",
+        "active": true,
+        "date_updated": 1798508903,
+        "date_posted": 1798508657,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304672",
+        "locations": [
+            "Fort Wayne, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "91434816-5165-4790-81ed-f9a888a159ff",
+        "title": "Senior Engineer \u2013 Test",
+        "active": true,
+        "date_updated": 1798508904,
+        "date_posted": 1798508657,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304705",
+        "locations": [
+            "Fort Wayne, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "793cc8a6-8ef9-4484-ad20-2a2588f21638",
+        "title": "Components Engineer 1",
+        "active": true,
+        "date_updated": 1798508906,
+        "date_posted": 1798508659,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304113",
+        "locations": [
+            "Fort Wayne, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "7806ab4d-308d-4157-b5ac-22eb4b15b044",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1798508896,
+        "date_posted": 1798508651,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306369",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "MBA",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BAE Systems",
+        "id": "601e5971-eb43-4ccb-a45f-09d6f1dddc35",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798508902,
+        "date_posted": 1798508655,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305466",
+        "locations": [
+            "Wayne, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "019180f8-f0b3-4a07-8244-ad20c9322b7d",
+        "title": "Software Engineer 2",
+        "active": true,
+        "date_updated": 1798508886,
+        "date_posted": 1798508644,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307227",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "18b7a1f2-ef91-496a-bd47-9a144e03292f",
+        "title": "Software Engineer 2",
+        "active": true,
+        "date_updated": 1798508911,
+        "date_posted": 1798508662,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=303429",
+        "locations": [
+            "Manchester, NH",
+            "Nashua, NH",
+            "Hudson, NH",
+            "Merrimack, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "184b8969-4668-4fbe-8cd0-aa20df053fb0",
+        "title": "Product Test Engineer",
+        "active": true,
+        "date_updated": 1798508895,
+        "date_posted": 1798508652,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306056",
+        "locations": [
+            "Fort Wayne, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "e37ef46b-3974-405c-8781-353ad2fae171",
+        "title": "Test Engineer 2",
+        "active": true,
+        "date_updated": 1798508874,
+        "date_posted": 1798508638,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307669",
+        "locations": [
+            "Fort Wayne, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "BAE Systems",
+        "id": "73112f9c-a145-4375-84c8-a43218b999c0",
+        "title": "Geographic Information System Technician 1",
+        "active": true,
+        "date_updated": 1798508881,
+        "date_posted": 1798508641,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307439",
+        "locations": [
+            "Utah"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "a531635a-9477-4b80-80b3-2873ead2e19e",
+        "title": "Engineer 2 \u2013 Sw",
+        "active": true,
+        "date_updated": 1798508878,
+        "date_posted": 1798508639,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307735",
+        "locations": [
+            "New Hampshire",
+            "Hudson, NH",
+            "Merrimack, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BAE Systems",
+        "id": "c0e9542d-f2fa-4edd-8430-0400dc08b3c5",
+        "title": "Software Engineer 1",
+        "active": true,
+        "date_updated": 1798508868,
+        "date_posted": 1798508634,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308277",
+        "locations": [
+            "Fort Wayne, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Atomics",
+        "id": "cf05571b-7516-4f8e-9518-981a1138e475",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1798508791,
+        "date_posted": 1798508597,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5221148",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Atomics",
+        "id": "738ca9d6-4585-45e4-9dd6-06ed2861fc24",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1798508797,
+        "date_posted": 1798508600,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5232607",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KEB America",
+        "id": "eb4e581c-abf6-48cb-a16a-b17153aebe48",
+        "title": "Software Design Engineer",
+        "active": true,
+        "date_updated": 1798508701,
+        "date_posted": 1797453038,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736656",
+        "locations": [
+            "Shakopee, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/KEB-America",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Atomics",
+        "id": "c88c69d8-81c8-464e-bd4a-67f7cb94e0f2",
+        "title": "Software Developer 2",
+        "active": true,
+        "date_updated": 1798508779,
+        "date_posted": 1798508592,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5223369",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Atomics",
+        "id": "868aabdd-abad-4602-86c8-67dd22f1f89c",
+        "title": "X-Ray Calibration Scientist",
+        "active": true,
+        "date_updated": 1798508776,
+        "date_posted": 1798508591,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240118",
+        "locations": [
+            "Livermore, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Atomics",
+        "id": "28c1f1e9-b6ac-4f61-a63d-7b532a9ede88",
+        "title": "PC Board Designer 1",
+        "active": true,
+        "date_updated": 1798508773,
+        "date_posted": 1798508589,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240640",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Atomics",
+        "id": "e2bed234-3bb3-4e7d-9340-6f996be847b5",
+        "title": "Software Developer 2",
+        "active": true,
+        "date_updated": 1798508784,
+        "date_posted": 1798508594,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236870",
+        "locations": [
+            "Poway, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Atomics",
+        "id": "8a6014c6-489b-4084-b3d5-39a20338b531",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1798508781,
+        "date_posted": 1798508594,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5239122",
+        "locations": [
+            "Poway, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Atomics",
+        "id": "1358e1a2-d008-4196-a497-543dabc88698",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1798508788,
+        "date_posted": 1798508597,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5239334",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Atomics",
+        "id": "53ee3112-9bc8-454a-934c-909ee3f4ff37",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1798508771,
+        "date_posted": 1798508589,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240100",
+        "locations": [
+            "Poway, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Atomics",
+        "id": "a58b9588-c479-40e9-9340-e8c52d96805b",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1798508781,
+        "date_posted": 1798508594,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5239106",
+        "locations": [
+            "Poway, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "General Atomics",
+        "id": "6f44c800-c595-482f-94ee-85911dd9b54d",
+        "title": "Machine Learning Engineer 1",
+        "active": true,
+        "date_updated": 1798508785,
+        "date_posted": 1798508595,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877",
+        "locations": [
+            "Poway, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Atomics",
+        "id": "3dc208f3-d2a5-42ed-82b0-d62daf88eb0f",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1798508787,
+        "date_posted": 1798508596,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237488",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Atomics",
+        "id": "3843a03e-59a8-4acb-8ae8-a6f854862e54",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1798508778,
+        "date_posted": 1798508593,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5232608",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Atomics",
+        "id": "45b6d8bc-a4ab-42c5-88a7-5516e594695b",
+        "title": "Electronics Test Technician 3",
+        "active": true,
+        "date_updated": 1798508774,
+        "date_posted": 1798508588,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5235992",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Atomics",
+        "id": "2a6ef0e5-41a2-4030-a533-5f5875901af7",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1798508792,
+        "date_posted": 1798508597,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237499",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Atomics",
+        "id": "086c2842-fe82-4fd5-ad1f-9029071b59ce",
+        "title": "Software Developer 1",
+        "active": true,
+        "date_updated": 1798508770,
+        "date_posted": 1798508588,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5241170",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Atomics",
+        "id": "6d6a46f4-942d-402a-9d25-253d55924206",
+        "title": "Printed Circuit Board Designer 3",
+        "active": true,
+        "date_updated": 1798508769,
+        "date_posted": 1798508587,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5199679",
+        "locations": [
+            "Poway, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Microsoft",
+        "id": "a66b93d0-cfcd-4c91-a5f6-8cbe46103e9a",
+        "title": "Software Engineer",
+        "active": true,
+        "date_updated": 1798508721,
+        "date_posted": 1798508526,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073452",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Atomics",
+        "id": "7e7ef524-db8a-4ca9-b0d1-0145490d90dc",
+        "title": "Engineer 2",
+        "active": true,
+        "date_updated": 1798508765,
+        "date_posted": 1798508585,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5229212",
+        "locations": [
+            "Poway, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Atomics",
+        "id": "09d616ea-8700-4ce6-8fd2-19f6ea832a7c",
+        "title": "PC Board Designer 1",
+        "active": true,
+        "date_updated": 1798508764,
+        "date_posted": 1798508587,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240641",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "S&P Global",
+        "id": "93810f7c-51fa-4a74-9202-f8277edc5a67",
+        "title": "IMPACT Graduate",
+        "active": true,
+        "date_updated": 1798508521,
+        "date_posted": 1798416000,
+        "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/IMPACT-Graduate---GPCS---DC_333540-1",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/SP-Global",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "S&P Global",
+        "id": "e2a0591c-a429-4b80-a592-b74fe67485f6",
+        "title": "IMPACT Graduate New Grad",
+        "active": true,
+        "date_updated": 1798508594,
+        "date_posted": 1798416000,
+        "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---ETSS_333551-2",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SP-Global",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NVIDIA",
+        "id": "5ed5463f-a908-4714-ba0d-d92cf856fe8b",
+        "title": "AI Research Scientist New Grad",
+        "active": true,
+        "date_updated": 1798508541,
+        "date_posted": 1798416000,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Matrix Global",
+        "id": "666e4afd-4064-4e84-8078-03f50a0a0242",
+        "title": "AI Engineer",
+        "active": true,
+        "date_updated": 1798508342,
+        "date_posted": 1798508253,
+        "url": "https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E",
+        "locations": [
+            "Miami, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Matrix-Global",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Bitdeer",
+        "id": "ed8ff144-fb4c-4973-82b4-7cd950df5921",
+        "title": "Repair Technician",
+        "active": true,
+        "date_updated": 1798508399,
+        "date_posted": 1798508215,
+        "url": "https://bitdeer.breezy.hr/p/a2675cc9c5d0/apply",
+        "locations": [
+            "Rockdale, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Bitdeer",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bitdeer",
+        "id": "a6494f89-b792-4e21-a940-91bcdf3e72e4",
+        "title": "Site Reliability Engineer Monitoring Platform Software Engineer",
+        "active": true,
+        "date_updated": 1798508395,
+        "date_posted": 1798508205,
+        "url": "https://bitdeer.breezy.hr/p/ed6314823d0c/apply",
+        "locations": [
+            "Austin, TX",
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bitdeer",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SpaceX",
+        "id": "3a259ac2-ef66-4075-a162-491b2cadd783",
+        "title": "Embedded Software Engineer - Wireless, Starlink",
+        "active": true,
+        "date_updated": 1798508161,
+        "date_posted": 1798490158,
+        "url": "https://boards.greenhouse.io/spacex/jobs/9001001002",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SpaceX",
+        "id": "67d8574f-2bb9-4468-9f1f-dcdc83f5c150",
+        "title": "Embedded Software Engineer - Wireless",
+        "active": true,
+        "date_updated": 1798508161,
+        "date_posted": 1798490156,
+        "url": "https://boards.greenhouse.io/spacex/jobs/9001002002",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/SpaceX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Infinite Computer Solutions",
+        "id": "509ff67d-e77c-4c21-b8b6-1c323ddfd7a1",
+        "title": "Junior Product Manager",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510138,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=59100",
+        "locations": [
+            "Georgia"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infinite Computer Solutions",
+        "id": "95434f15-877d-4f5c-a510-dcbc2aad06f4",
+        "title": "Application Developer",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510125,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62603",
+        "locations": [
+            "California"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infinite Computer Solutions",
+        "id": "8384da0b-f76b-4b6c-a9c5-b37b80f85cd0",
+        "title": "Application Developer",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510132,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=63087",
+        "locations": [
+            "California"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infinite Computer Solutions",
+        "id": "3db7b227-f92e-409c-aebf-c44952a077ea",
+        "title": "Associate Application Developer",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510137,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=58714",
+        "locations": [
+            "Indiana"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infinite Computer Solutions",
+        "id": "1079e84b-fdbe-4c7a-8806-866105e3755e",
+        "title": "Associate Application Developer",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510126,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=58715",
+        "locations": [
+            "Indiana"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infinite Computer Solutions",
+        "id": "0d723402-2297-4398-a016-7248bf63348e",
+        "title": "Application Developer",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510128,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62300",
+        "locations": [
+            "California"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infinite Computer Solutions",
+        "id": "105ab918-6e38-4eeb-bbe3-9fbd5c1f3852",
+        "title": "Associate Application Developer",
+        "active": true,
+        "date_updated": 1798510141,
+        "date_posted": 1798510126,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=58713",
+        "locations": [
+            "Indiana"
+        ],
+        "company_url": "https://simplify.jobs/c/Infinite-Computer-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Autonomous Solutions",
+        "id": "2a440a6a-3de2-4d55-b552-e30bfc51c175",
+        "title": "Electrical Engineer 1",
+        "active": true,
+        "date_updated": 1798537015,
+        "date_posted": 1796444103,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4550558",
+        "locations": [
+            "Mendon, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/Autonomous-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "American Bankers Association",
+        "id": "239162b3-cd21-4999-8ea1-7ff861415e75",
+        "title": "Economic Research Associate",
+        "active": true,
+        "date_updated": 1798538221,
+        "date_posted": 1797292800,
+        "url": "https://aba.wd1.myworkdayjobs.com/aba/job/US-DC-Main-Office/Economic-Research-Associate_R642",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/American-Bankers-Association",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Symbotic",
+        "id": "353696a5-0e76-4669-9781-9eb9aa5ddd0f",
+        "title": "Robotics Controls Engineer New Grad",
+        "active": true,
+        "date_updated": 1798540039,
+        "date_posted": 1797724800,
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807",
+        "locations": [
+            "Wilmington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Symbotic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Visa",
+        "id": "463d4cb7-745a-4d1d-bb97-59f5e71f6c69",
+        "title": "Data Engineer",
+        "active": true,
+        "date_updated": 1798541644,
+        "date_posted": 1797364908,
+        "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Engineer_REF088064W",
+        "locations": [
+            "Foster City, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Visa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "State of Hawaii",
+        "id": "82fe2de8-10a0-4d73-8cf5-cef53b904efc",
+        "title": "Programmer - Band A",
+        "active": true,
+        "date_updated": 1798544026,
+        "date_posted": 1798538400,
+        "url": "https://www.governmentjobs.com/careers/hawaii/jobs/5589651-0",
+        "locations": [
+            "Hawaii"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-Hawaii",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Symbotic",
+        "id": "a0b8e692-ed11-4ed7-a1bd-a97d81f03529",
+        "title": "Software Engineer New Grad - Platform",
+        "active": true,
+        "date_updated": 1798550296,
+        "date_posted": 1797811200,
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826",
+        "locations": [
+            "Wilmington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Symbotic",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
