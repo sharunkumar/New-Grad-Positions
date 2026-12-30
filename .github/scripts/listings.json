@@ -1,169 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Amgen",
-        "id": "dc8c54fe-dddb-4a44-8859-3f98f0dfa076",
-        "title": "Data Scientist",
-        "active": false,
-        "date_updated": 1777874985,
-        "date_posted": 1777874707,
-        "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/US---IL---Deerfield/Data-Scientist_R-239041",
-        "locations": [
-            "Highland Park, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Amgen",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "date_updated": 1778149764,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://www.google.com/about/careers/applications/jobs/results/139736153191260870",
-        "company_name": "Google",
-        "title": "Forward Deployed Engineer I, GenAI, Google Cloud",
-        "locations": [
-            "San Francisco, CA",
-            "Atlanta, GA",
-            "Austin, TX",
-            "Boulder, CO",
-            "Cambridge, MA",
-            "Chicago, IL",
-            "Addison, TX",
-            "Detroit, MI",
-            "Irvine, CA",
-            "Kirkland, WA",
-            "Miami, FL",
-            "New York, NY",
-            "Portland, OR",
-            "Los Angeles, CA",
-            "Reston, VA",
-            "Seattle, WA",
-            "Sunnyvale, CA",
-            "Washington D.C., DC"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "a158377a-89ea-49a3-aca0-2e8cae828326",
-        "date_posted": 1777888539,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1778149764,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [],
-        "url": "https://ryder.wd5.myworkdayjobs.com/en-US/rydercareers/job/USA---Remote-FL/Backend-Developer-I_R170526",
-        "company_name": "Ryder",
-        "title": "Backend Developer I",
-        "locations": [
-            "Remote in USA (FL)"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "a9ee7812-7107-4bf6-af03-b90990161240",
-        "date_posted": 1777888738,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777888926,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
-        "degrees": [],
-        "url": "https://jobs.baesystems.com/global/en/job/BAE1US124432BREXTERNAL/Entry-Level-Software-Engineer",
-        "company_name": "BAE Systems",
-        "title": "Entry Level Software Engineer",
-        "locations": [
-            "Totowa, NJ"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "65849b96-f8c1-491c-a19f-a23719bc19ce",
-        "date_posted": 1777888926,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1778149764,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": false,
-        "degrees": [],
-        "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-848--1151-E-Hermans-Rd--BLDG-848/Software-Security-Engineer-I_01842181",
-        "company_name": "RTX",
-        "title": "Software Security Engineer I",
-        "locations": [
-            "Tucson, AZ"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "c245550c-b4ae-4e7b-bb7b-934d15f47856",
-        "date_posted": 1777889335,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1778149764,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": false,
-        "degrees": [],
-        "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WZS--2501-W-University-Dr--WZS-BLDG/XMLNAME-2026-Fulltime----Raytheon-RF-Test-Software-Engineer---Onsite_01841906",
-        "company_name": "RTX",
-        "title": "Raytheon RF Test Software Engineer",
-        "locations": [
-            "McKinney, TX"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "eb2e27e7-c483-438d-9279-67602fdeb28a",
-        "date_posted": 1777889364,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1784656270,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": false,
-        "degrees": [],
-        "url": "https://jobs.smartrecruiters.com/ServiceNow/2274d8e3-af4a-4935-b065-f65622b5ea3f",
-        "company_name": "ServiceNow",
-        "title": "Associate Software Engineer, Core Infrastructure - Moveworks",
-        "locations": [
-            "Mountain View, CA"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "6ca6422c-bcbd-41cb-ac84-556ba2fa36e0",
-        "date_posted": 1777889480,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1782221945,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": false,
-        "degrees": [],
-        "url": "https://jobs.smartrecruiters.com/ServiceNow/99c06c61-284f-4c2b-bd4d-1a7b53bf3fa4",
-        "company_name": "ServiceNow",
-        "title": "Associate Software Engineer, Search Infrastructure - Moveworks",
-        "locations": [
-            "Mountain View, CA"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "137780b9-5af2-4acd-9b29-8323d8456aab",
-        "date_posted": 1777889506,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Exponent",
         "id": "6ebaa8e4-54ca-4e56-97f7-d3ea93a35f0f",
@@ -18345,28 +18182,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Uber",
-        "id": "fe4fe997-8c78-4f75-ab2a-12a87066a43d",
-        "title": "Graduate PhD Scientist 2",
-        "active": false,
-        "date_updated": 1779271446,
-        "date_posted": 1777885543,
-        "url": "https://www.uber.com/global/en/careers/list/158984/",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Uber",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
     },
     {
         "source": "Simplify",
@@ -242457,7 +242272,7 @@
         "company_name": "TSC",
         "id": "792e817b-1338-4f44-9ec4-56c90fffb455",
         "title": "Embedded Software Engineer - Product Solutions",
-        "active": false,
+        "active": true,
         "date_updated": 1790374861,
         "date_posted": 1787702400,
         "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Huntsville-AL-Discovery/Junior-Embedded-Software-Engineer_JR2741",
@@ -301375,7 +301190,7 @@
         "company_name": "TikTok",
         "id": "8d9f37dc-7e91-4b54-8583-f266af7d0c8a",
         "title": "Research Engineer - Agentic Video Editing",
-        "active": false,
+        "active": true,
         "date_updated": 1793950220,
         "date_posted": 1793950131,
         "url": "https://lifeattiktok.com/search/7704036750285867269",
@@ -303374,7 +303189,7 @@
         "company_name": "AO Globe Life",
         "id": "3412319c-9c56-4b35-8b4a-d636b3b258b0",
         "title": "Business Insights Assistant \u2013 Entry Level - Start Your Career",
-        "active": false,
+        "active": true,
         "date_updated": 1794266700,
         "date_posted": 1794266560,
         "url": "https://aoglobelifebrittmarieyarian.applytojob.com/apply/3xbEH2HrCY/---------------------------------Remote-Business-Insights-Assistant-Entry-Level-Start-Your-Career",
@@ -306052,7 +305867,7 @@
         "company_name": "Goldman Sachs",
         "id": "60ba5d46-1da9-4411-9d8c-797c4a1811f2",
         "title": "Software Engineer - Software Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1794353978,
         "date_posted": 1794351889,
         "url": "https://higher.gs.com/roles/188640",
@@ -316377,7 +316192,7 @@
         "company_name": "Rise Internet",
         "id": "2826d282-8f4d-4136-ac55-8b63c5942327",
         "title": "Software Engineer 1",
-        "active": false,
+        "active": true,
         "date_updated": 1795158743,
         "date_posted": 1795158577,
         "url": "https://workforcenow.adp.com/job?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=9204447887026_1",
@@ -350710,7 +350525,7 @@
         "company_name": "L3Harris Technologies",
         "id": "ccc52ef8-ea4c-4073-a469-c0b0705e9545",
         "title": "Associate Integration and Test Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1797968012,
         "date_posted": 1797967904,
         "url": "https://jobs.l3harris.com/job/Palm-Bay-Associate,-Integration-&-Test-Engineer-FL-32905/1460770100/?ats=successfactors",
@@ -351165,7 +350980,7 @@
         "company_name": "Iowa State University",
         "id": "18acb3ba-d391-4e79-9cb3-69d162301d5a",
         "title": "Software Developer 1",
-        "active": true,
+        "active": false,
         "date_updated": 1797984040,
         "date_posted": 1797897600,
         "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451",
@@ -351756,7 +351571,7 @@
         "company_name": "Cencora",
         "id": "cfc6f441-d93a-423b-bf14-b3f6c86a7d95",
         "title": "Engineer 1 - Full-Stack Engineering",
-        "active": true,
+        "active": false,
         "date_updated": 1798054940,
         "date_posted": 1797984000,
         "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--Full-Stack-Engineering_R2621677-1",
@@ -352281,7 +352096,7 @@
         "company_name": "Lilac Solutions",
         "id": "17ab38bf-40f6-40f0-be3f-313e9c8c4654",
         "title": "Applied AI Engineer",
-        "active": true,
+        "active": false,
         "date_updated": 1798106993,
         "date_posted": 1798106801,
         "url": "https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
@@ -356279,7 +356094,7 @@
         "company_name": "Safari Circuits",
         "id": "fa3903bb-95ee-42db-b796-8a6db36d62ee",
         "title": "Web Application Developer 1 - Army Logistics",
-        "active": true,
+        "active": false,
         "date_updated": 1798282362,
         "date_posted": 1798282245,
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5330343c-20f8-4939-818b-05c605dedc1e&jobId=9201019023796_112&requisitionId=9201019023796_112",
@@ -358075,7 +357890,7 @@
         "company_name": "State of Louisiana",
         "id": "8125600f-5405-4c08-9674-1a4c8757c6ed",
         "title": "Education Research Analyst 1",
-        "active": true,
+        "active": false,
         "date_updated": 1798297921,
         "date_posted": 1797400800,
         "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5578192-0",
@@ -361449,7 +361264,7 @@
         "company_name": "e2f",
         "id": "6980ba21-27ac-430e-ac6b-81efaa9d85d8",
         "title": "Audio Preference Evaluation Annotator - Swedish",
-        "active": true,
+        "active": false,
         "date_updated": 1798473632,
         "date_posted": 1798473428,
         "url": "https://e2finc.clearcompany.com/careers/jobs/155f1a02-a6fd-959d-fb17-002d9bf22737/apply",
@@ -364451,5 +364266,44 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Qualcomm",
+        "id": "8e4eb854-b702-4698-9cd0-87b64dd00cba",
+        "title": "SoC Power Design Engineer - ASICS Engineering",
+        "active": true,
+        "date_updated": 1798628221,
+        "date_posted": 1798628201,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446721658131",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Innodata",
+        "id": "c08c4d5c-0487-4b0f-9829-6851e062f4b9",
+        "title": "GIS Specialist - Agriculture, Project Based",
+        "active": true,
+        "date_updated": 1798628401,
+        "date_posted": 1797628221,
+        "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4560658009",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Innodata",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
